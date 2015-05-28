@@ -12,4 +12,4 @@ app.Notepad.Edit.TypeKeys ("pywinauto Works!", with_spaces = True)
 
 Current project page: http://pywinauto.github.io/
 
-Previous author's project page: https://code.google.com/p/pywinauto/
+Previous project page: https://code.google.com/p/pywinauto/
