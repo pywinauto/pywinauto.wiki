@@ -24,3 +24,6 @@
 | Python 2.7 64-bit | N/A |
 | Python 3.4 32-bit | 93,9% (245/261) |
 | Python 3.4 64-bit | N/A |
+
+### AppVeyor continuous integration
+[![Build status](https://ci.appveyor.com/api/projects/status/ykk30v7vcvkmpnoq/branch/master?svg=true)](https://ci.appveyor.com/project/vasily-v-ryabov/pywinauto/branch/master)
