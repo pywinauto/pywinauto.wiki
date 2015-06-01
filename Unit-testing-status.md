@@ -19,11 +19,11 @@
 | Python 3.4 32-bit | 89,7% (235/262) |
 | Python 3.4 64-bit | 89,3% (234/262) |
 
-### WinServer2008 x64 (1024x768) - April
+### WinServer2008 x64 (1024x768) - May, 31
 
 | Platform     | unit tests pass rate |
 |-------------------|-----------------|
-| Python 2.7 32-bit | 93,9% (245/261) |
-| Python 2.7 64-bit | N/A |
-| Python 3.4 32-bit | 93,9% (245/261) |
-| Python 3.4 64-bit | N/A |
+| Python 2.7 32-bit | 95,8% (251/262) |
+| Python 2.7 64-bit | 96,2% (252/262) |
+| Python 3.4 32-bit | 96,2% (252/262) |
+| Python 3.4 64-bit | 96,2% (252/262) |
