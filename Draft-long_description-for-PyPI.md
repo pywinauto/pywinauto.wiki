@@ -8,8 +8,8 @@ Installation
 - Just run ``pip install pywinauto``
 
 (Python 2.5, 2.6)
-- Install `pyWin32 extensions`_ (no need for ActivePython)
+- Install pyWin32 extensions: http://sourceforge.net/projects/pywin32/files/pywin32/ (no need for ActivePython)
+- Run ``pip install pywinauto`` or unzip and run ``python setup.py install``
+
 
 TODO: add more details here
-
-.._pyWin32 extensions: http://sourceforge.net/projects/pywin32/files/pywin32/
