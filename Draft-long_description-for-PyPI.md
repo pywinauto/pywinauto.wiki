@@ -11,7 +11,7 @@ Installation
 
 (Python 2.6)
 - Install pyWin32 extensions: http://sourceforge.net/projects/pywin32/files/pywin32/ (no need for ActivePython)
-- Run ``pip install pywinauto`` or unzip and run ``python setup.py install``
+- Unzip pywinauto archive and run ``python setup.py install``
 
 (Python 2.5 and earlier is not supported)
 
