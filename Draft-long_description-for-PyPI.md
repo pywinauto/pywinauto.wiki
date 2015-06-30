@@ -7,9 +7,11 @@ Recommended usage: 64-bit Python is for 64-bit applications; 32-bit Python is fo
 Installation
 ------------
 (Python 2.7 and 3.x)
+
 - Just run ``pip install pywinauto``
 
 (Python 2.6)
+
 - Install pyWin32 extensions: http://sourceforge.net/projects/pywin32/files/pywin32/ (no need for ActivePython)
 - Unzip pywinauto archive and run ``python setup.py install``
 
