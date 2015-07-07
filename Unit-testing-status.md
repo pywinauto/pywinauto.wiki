@@ -1,6 +1,7 @@
 ### Continuous integration
 * [![Build status](https://ci.appveyor.com/api/projects/status/ykk30v7vcvkmpnoq/branch/master?svg=true)](https://ci.appveyor.com/project/vasily-v-ryabov/pywinauto/branch/master)
 * [![codecov.io](http://codecov.io/github/pywinauto/pywinauto/coverage.svg?branch=master)](http://codecov.io/github/pywinauto/pywinauto?branch=master)
+* [![Code Issues](http://www.quantifiedcode.com/api/v1/project/6d66337b96ed4cb1b01574ec3d39f9e7/badge.svg)](http://www.quantifiedcode.com/app/project/6d66337b96ed4cb1b01574ec3d39f9e7)
 
 ### Win7 x64 (1920x1080) - July, 01
 
