@@ -1,7 +1,6 @@
 (2015, September, 8)
 
-GitHub (number of stars):
-
+### GitHub (number of stars):
 1. [autopy](https://github.com/msanders/autopy/) - 548
 2. [AutoHotkey](https://github.com/Lexikos/AutoHotkey_L/) - 444
 3. [pyautogui](https://github.com/asweigart/pyautogui) - 247
@@ -13,7 +12,7 @@ GitHub (number of stars):
 9. [UISoup](https://github.com/F1ashhimself/UISoup) - 6
 10. [uimap](https://github.com/renorzr/uimap) - 1
 
-StackOverflow (number of questions):
+### StackOverflow (number of questions):
 1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 1593
 2. [AutoIt](http://stackoverflow.com/questions/tagged/autoit) - 1067
 3. [White](http://stackoverflow.com/questions/tagged/white) - 150
