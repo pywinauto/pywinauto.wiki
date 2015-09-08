@@ -6,11 +6,12 @@
 3. [pyautogui](https://github.com/asweigart/pyautogui) - 247
 4. [pyatom](https://github.com/pyatom/pyatom) - 113
 5. [LDTP cobra](https://github.com/ldtp/cobra) - 54
-6. [pywinauto](https://github.com/pywinauto/pywinauto) - 33
-7. [pyautoit](https://github.com/jacexh/pyautoit) - 18
-8. [AXUI](https://github.com/xcgspring/AXUI) - 8
-9. [UISoup](https://github.com/F1ashhimself/UISoup) - 6
-10. [uimap](https://github.com/renorzr/uimap) - 1
+6. [Winium.Desktop](https://github.com/2gis/Winium.Desktop) - 35
+7. [pywinauto](https://github.com/pywinauto/pywinauto) - **33**
+8. [pyautoit](https://github.com/jacexh/pyautoit) - 18
+9. [AXUI](https://github.com/xcgspring/AXUI) - 8
+10. [UISoup](https://github.com/F1ashhimself/UISoup) - 6
+11. [uimap](https://github.com/renorzr/uimap) - 1
 
 ### StackOverflow (number of tagged questions)
 1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 1593
