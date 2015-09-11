@@ -1,4 +1,4 @@
-(2015, September, 10)
+(2015, September, 12)
 
 ### GitHub (number of stars)
 1. [autopy](https://github.com/msanders/autopy/) - 550
@@ -6,8 +6,8 @@
 3. [pyautogui](https://github.com/asweigart/pyautogui) - 249
 4. [pyatom](https://github.com/pyatom/pyatom) - 113
 5. [LDTP cobra](https://github.com/ldtp/cobra) - 54
-6. [pywinauto](https://github.com/pywinauto/pywinauto) - **42**
-7. [Winium.Desktop](https://github.com/2gis/Winium.Desktop) - 35
+6. [pywinauto](https://github.com/pywinauto/pywinauto) - **46**
+7. [Winium.Desktop](https://github.com/2gis/Winium.Desktop) - 34
 8. [pyautoit](https://github.com/jacexh/pyautoit) - 18
 9. [AXUI](https://github.com/xcgspring/AXUI) - 8
 10. [UISoup](https://github.com/F1ashhimself/UISoup) - 6
