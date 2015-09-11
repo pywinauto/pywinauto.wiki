@@ -3,6 +3,8 @@
 * [![codecov.io](http://codecov.io/github/pywinauto/pywinauto/coverage.svg?branch=master)](http://codecov.io/github/pywinauto/pywinauto?branch=master)
 * [![Code Issues](http://www.quantifiedcode.com/api/v1/project/9d5d994af16f46a28961f01dfc63091d/badge.svg)](https://www.quantifiedcode.com/app/project/gh:pywinauto:pywinauto)
 
+![codecov.io](http://codecov.io/github/pywinauto/pywinauto/branch.svg?branch=master)
+
 ### Win7 x64 (1920x1080) - July, 01
 
 | Platform     | unit tests pass rate |
