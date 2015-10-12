@@ -19,7 +19,7 @@
 1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 1636
 2. [AutoIt](http://stackoverflow.com/questions/tagged/autoit) - 1097
 3. [White](http://stackoverflow.com/questions/tagged/white) - 130
-4. [pywinauto](http://stackoverflow.com/questions/tagged/pywinauto) - **105**
+4. [pywinauto](http://stackoverflow.com/questions/tagged/pywinauto) - **106**
 5. [RAutomation](http://stackoverflow.com/questions/tagged/RAutomation) - 15
 6. [pyautogui](http://stackoverflow.com/questions/tagged/pyautogui) - 3
 7. [autopy](http://stackoverflow.com/questions/tagged/autopy) - 2
@@ -27,7 +27,7 @@
 ### StackOverflow (number of search results)
 1. [AutoHotKey](http://stackoverflow.com/search?tab=newest&q=AutoHotkey) - 5 012
 2. [AutoIt](http://stackoverflow.com/search?tab=newest&q=AutoIt) - 3 917
-3. [pywinauto](http://stackoverflow.com/search?tab=newest&q=pywinauto) - 399
+3. [pywinauto](http://stackoverflow.com/search?tab=newest&q=pywinauto) - 400
 4. [RAutomation](http://stackoverflow.com/search?tab=newest&q=RAutomation) - 85
 5. [autopy](http://stackoverflow.com/search?tab=newest&q=autopy) - 67
 6. [pyautogui](http://stackoverflow.com/search?tab=newest&q=pyautogui) - 54
