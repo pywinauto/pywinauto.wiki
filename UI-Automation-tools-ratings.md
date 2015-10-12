@@ -21,7 +21,8 @@
 3. [White](http://stackoverflow.com/questions/tagged/white) - 130
 4. [pywinauto](http://stackoverflow.com/questions/tagged/pywinauto) - **105**
 5. [RAutomation](http://stackoverflow.com/questions/tagged/RAutomation) - 15
-6. [autopy](http://stackoverflow.com/questions/tagged/autopy) - 2
+6. [pyautogui](http://stackoverflow.com/questions/tagged/pyautogui) - 3
+7. [autopy](http://stackoverflow.com/questions/tagged/autopy) - 2
 
 ### StackOverflow (number of search results)
 1. [AutoHotKey](http://stackoverflow.com/search?tab=newest&q=AutoHotkey) - 5 012
