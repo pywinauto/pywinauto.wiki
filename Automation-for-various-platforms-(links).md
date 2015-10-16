@@ -11,3 +11,8 @@
 * [AT-SPI on D-Bus](https://wiki.linuxfoundation.org/en/AT-SPI_on_D-Bus)
 * [Python Powered Accessibility (GNOME)](https://wiki.gnome.org/Accessibility/PythonPoweredAccessibility)
 * [IAccessible2 API](http://accessibility.linuxfoundation.org/a11yspecs/ia2/docs/html/)
+
+### Cross-platform
+
+* [swWxGuiTesting](http://swwxguitesting.wefi.net/)
+* [Funq - functional tests for QT](https://github.com/parkouss/funq)
