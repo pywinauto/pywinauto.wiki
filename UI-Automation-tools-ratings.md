@@ -16,12 +16,12 @@
 13. [uimap](https://github.com/renorzr/uimap) - 1
 
 ### StackOverflow (number of tagged questions)
-1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 1640
-2. [AutoIt](http://stackoverflow.com/questions/tagged/autoit) - 1099
-3. [White](http://stackoverflow.com/questions/tagged/white) - 133
-4. [pywinauto](http://stackoverflow.com/questions/tagged/pywinauto) - **108**
+1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 1641
+2. [AutoIt](http://stackoverflow.com/questions/tagged/autoit) - 1100
+3. [White](http://stackoverflow.com/questions/tagged/white) - 134
+4. [pywinauto](http://stackoverflow.com/questions/tagged/pywinauto) - **109**
 5. [RAutomation](http://stackoverflow.com/questions/tagged/RAutomation) - 15
-6. [pyautogui](http://stackoverflow.com/questions/tagged/pyautogui) - 3
+6. [pyautogui](http://stackoverflow.com/questions/tagged/pyautogui) - 5
 7. [autopy](http://stackoverflow.com/questions/tagged/autopy) - 2
 
 ### StackOverflow (number of search results)
