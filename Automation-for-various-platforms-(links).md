@@ -4,3 +4,10 @@
 * [UI Automation API for Windows 10](https://msdn.microsoft.com/en-us/library/windows/apps/hh452772.aspx) (MSDN)
 * [Java Access Bridge](http://www.oracle.com/technetwork/articles/javase/index-jsp-136191.html)
   - [Java Access Bridge 2.0.2 Developer's guide](http://docs.oracle.com/javase/accessbridge/2.0.2/index.html)
+
+### Linux
+
+* [Open Accessibility (A11y) Workgroup](http://www.linuxfoundation.org/collaborate/workgroups/accessibility)
+* [AT-SPI on D-Bus](https://wiki.linuxfoundation.org/en/AT-SPI_on_D-Bus)
+* [Python Powered Accessibility (GNOME)](https://wiki.gnome.org/Accessibility/PythonPoweredAccessibility)
+* [IAccessible2 API](http://accessibility.linuxfoundation.org/a11yspecs/ia2/docs/html/)
