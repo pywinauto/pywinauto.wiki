@@ -1,13 +1,13 @@
-(2015, October, 16)
+(2015, October, 19)
 
 ### GitHub (number of stars)
 1. [autopy](https://github.com/msanders/autopy/) - 559
-2. [AutoHotkey](https://github.com/Lexikos/AutoHotkey_L/) - 470
-3. [TestStack.White](https://github.com/TestStack/White) - 368
-4. [pyautogui](https://github.com/asweigart/pyautogui) - 270
+2. [AutoHotkey](https://github.com/Lexikos/AutoHotkey_L/) - 474
+3. [TestStack.White](https://github.com/TestStack/White) - 369
+4. [pyautogui](https://github.com/asweigart/pyautogui) - 273
 5. [pyatom](https://github.com/pyatom/pyatom) - 116
 6. [RAutomation](https://github.com/jarmo/RAutomation) - 82
-7. [pywinauto](https://github.com/pywinauto/pywinauto) - **68**
+7. [pywinauto](https://github.com/pywinauto/pywinauto) - **70**
 8. [LDTP cobra](https://github.com/ldtp/cobra) - 56
 9. [Winium.Desktop](https://github.com/2gis/Winium.Desktop) - 40
 10. [pyautoit](https://github.com/jacexh/pyautoit) - 19
@@ -16,8 +16,8 @@
 13. [uimap](https://github.com/renorzr/uimap) - 1
 
 ### StackOverflow (number of tagged questions)
-1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 1641
-2. [AutoIt](http://stackoverflow.com/questions/tagged/autoit) - 1100
+1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 1643
+2. [AutoIt](http://stackoverflow.com/questions/tagged/autoit) - 1101
 3. [White](http://stackoverflow.com/questions/tagged/white) - 134
 4. [pywinauto](http://stackoverflow.com/questions/tagged/pywinauto) - **109**
 5. [RAutomation](http://stackoverflow.com/questions/tagged/RAutomation) - 15
