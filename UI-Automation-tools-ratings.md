@@ -1,13 +1,13 @@
-(2015, October, 23)
+(2015, October, 27)
 
 ### GitHub (number of stars)
-1. [autopy](https://github.com/msanders/autopy/) - 561
-2. [AutoHotkey](https://github.com/Lexikos/AutoHotkey_L/) - 481
-3. [TestStack.White](https://github.com/TestStack/White) - 369
-4. [pyautogui](https://github.com/asweigart/pyautogui) - 277
+1. [autopy](https://github.com/msanders/autopy/) - 565
+2. [AutoHotkey](https://github.com/Lexikos/AutoHotkey_L/) - 484
+3. [TestStack.White](https://github.com/TestStack/White) - 371
+4. [pyautogui](https://github.com/asweigart/pyautogui) - 279
 5. [pyatom](https://github.com/pyatom/pyatom) - 116
 6. [RAutomation](https://github.com/jarmo/RAutomation) - 82
-7. [pywinauto](https://github.com/pywinauto/pywinauto) - **72**
+7. [pywinauto](https://github.com/pywinauto/pywinauto) - **76**
 8. [LDTP cobra](https://github.com/ldtp/cobra) - 57
 9. [Winium.Desktop](https://github.com/2gis/Winium.Desktop) - 42
 10. [pyautoit](https://github.com/jacexh/pyautoit) - 19
@@ -16,20 +16,20 @@
 13. [uimap](https://github.com/renorzr/uimap) - 1
 
 ### StackOverflow (number of tagged questions)
-1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 1647
-2. [AutoIt](http://stackoverflow.com/questions/tagged/autoit) - 1103
-3. [White](http://stackoverflow.com/questions/tagged/white) - 135
+1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 1650
+2. [AutoIt](http://stackoverflow.com/questions/tagged/autoit) - 1105
+3. [White](http://stackoverflow.com/questions/tagged/white) - 138
 4. [pywinauto](http://stackoverflow.com/questions/tagged/pywinauto) - **110**
 5. [RAutomation](http://stackoverflow.com/questions/tagged/RAutomation) - 15
 6. [pyautogui](http://stackoverflow.com/questions/tagged/pyautogui) - 7
 7. [autopy](http://stackoverflow.com/questions/tagged/autopy) - 3
 
 ### StackOverflow (number of search results)
-1. [AutoHotKey](http://stackoverflow.com/search?tab=newest&q=AutoHotkey) - 5 039
-2. [AutoIt](http://stackoverflow.com/search?tab=newest&q=AutoIt) - 3 935
-3. [pywinauto](http://stackoverflow.com/search?tab=newest&q=pywinauto) - 409
+1. [AutoHotKey](http://stackoverflow.com/search?tab=newest&q=AutoHotkey) - 5 050
+2. [AutoIt](http://stackoverflow.com/search?tab=newest&q=AutoIt) - 3 948
+3. [pywinauto](http://stackoverflow.com/search?tab=newest&q=pywinauto) - 410
 4. [RAutomation](http://stackoverflow.com/search?tab=newest&q=RAutomation) - 85
-5. [autopy](http://stackoverflow.com/search?tab=newest&q=autopy) - 70
-6. [pyautogui](http://stackoverflow.com/search?tab=newest&q=pyautogui) - 63
+5. [autopy](http://stackoverflow.com/search?tab=newest&q=autopy) - 71
+6. [pyautogui](http://stackoverflow.com/search?tab=newest&q=pyautogui) - 65
 7. [LDTP](http://stackoverflow.com/search?tab=newest&q=LDTP) - 27
 8. [pyatom](http://stackoverflow.com/search?tab=newest&q=pyatom) - 8
