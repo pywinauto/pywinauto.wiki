@@ -14,5 +14,5 @@
 
 ### Cross-platform
 
-* [swWxGuiTesting](http://swwxguitesting.wefi.net/)
+* [swWxGuiTesting](http://swwxguitesting.wefi.net/), the GitHub [repo](https://github.com/jralls/wxGuiTesting)
 * [Funq - functional tests for QT](https://github.com/parkouss/funq)
