@@ -10,11 +10,11 @@
 7. [pywinauto](https://github.com/pywinauto/pywinauto) - **76**
 8. [LDTP cobra](https://github.com/ldtp/cobra) - 57
 9. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 49
-9. [Winium.Desktop](https://github.com/2gis/Winium.Desktop) - 42
-10. [pyautoit](https://github.com/jacexh/pyautoit) - 19
-11. [AXUI](https://github.com/xcgspring/AXUI) - 8
-12. [UISoup](https://github.com/F1ashhimself/UISoup) - 6
-13. [uimap](https://github.com/renorzr/uimap) - 1
+10. [Winium.Desktop](https://github.com/2gis/Winium.Desktop) - 42
+11. [pyautoit](https://github.com/jacexh/pyautoit) - 19
+12. [AXUI](https://github.com/xcgspring/AXUI) - 8
+13. [UISoup](https://github.com/F1ashhimself/UISoup) - 6
+14. [uimap](https://github.com/renorzr/uimap) - 1
 
 ### StackOverflow (number of tagged questions)
 1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 1650
