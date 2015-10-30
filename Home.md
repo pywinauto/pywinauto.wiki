@@ -5,9 +5,9 @@ GUI Automation with Python
 It is simple and the resulting scripts are very readable. How simple?
 
 ```python
-app.Notepad.MenuSelect("Help->About Notepad")
+app.UntitledNotepad.MenuSelect("Help->About Notepad")
 app.AboutNotepad.OK.Click()
-app.Notepad.Edit.TypeKeys ("pywinauto Works!", with_spaces = True)
+app.UntitledNotepad.Edit.TypeKeys ("pywinauto Works!", with_spaces = True)
 ```
 
 Current project page: http://pywinauto.github.io/
