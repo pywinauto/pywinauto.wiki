@@ -8,8 +8,8 @@
 5. [pyatom](https://github.com/pyatom/pyatom) - 116
 6. [pywinauto](https://github.com/pywinauto/pywinauto) - **81**
 7. [RAutomation (Ruby)](https://github.com/jarmo/RAutomation) - 81
-8. [LDTP cobra](https://github.com/ldtp/cobra) - 57
-9. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 49
+8. [LDTP cobra](https://github.com/ldtp/cobra) - 58
+9. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 50
 10. [Winium.Desktop](https://github.com/2gis/Winium.Desktop) - 43
 11. [pyautoit](https://github.com/jacexh/pyautoit) - 19
 12. [AXUI](https://github.com/xcgspring/AXUI) - 8
