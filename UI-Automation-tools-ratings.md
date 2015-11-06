@@ -2,12 +2,12 @@
 
 ### GitHub (number of stars)
 1. [autopy](https://github.com/msanders/autopy/) - 571
-2. [AutoHotkey (C++)](https://github.com/Lexikos/AutoHotkey_L/) - 488
+2. [AutoHotkey (C++)](https://github.com/Lexikos/AutoHotkey_L/) - 489
 3. [TestStack.White (C#)](https://github.com/TestStack/White) - 374
-4. [pyautogui](https://github.com/asweigart/pyautogui) - 290
-5. [pyatom](https://github.com/pyatom/pyatom) - 115
+4. [pyautogui](https://github.com/asweigart/pyautogui) - 292
+5. [pyatom](https://github.com/pyatom/pyatom) - 116
 6. [pywinauto](https://github.com/pywinauto/pywinauto) - **81**
-7. [RAutomation (Ruby)](https://github.com/jarmo/RAutomation) - 80
+7. [RAutomation (Ruby)](https://github.com/jarmo/RAutomation) - 81
 8. [LDTP cobra](https://github.com/ldtp/cobra) - 57
 9. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 49
 10. [Winium.Desktop](https://github.com/2gis/Winium.Desktop) - 43
