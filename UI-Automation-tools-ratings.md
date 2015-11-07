@@ -1,4 +1,4 @@
-(2015, November, 06)
+(2015, November, 07)
 
 ### GitHub (number of stars)
 1. [autopy](https://github.com/msanders/autopy/) - 571
@@ -6,7 +6,7 @@
 3. [TestStack.White (C#)](https://github.com/TestStack/White) - 374
 4. [pyautogui](https://github.com/asweigart/pyautogui) - 292
 5. [pyatom](https://github.com/pyatom/pyatom) - 116
-6. [pywinauto](https://github.com/pywinauto/pywinauto) - **81**
+6. [pywinauto](https://github.com/pywinauto/pywinauto) - **82**
 7. [RAutomation (Ruby)](https://github.com/jarmo/RAutomation) - 81
 8. [LDTP cobra](https://github.com/ldtp/cobra) - 58
 9. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 50
