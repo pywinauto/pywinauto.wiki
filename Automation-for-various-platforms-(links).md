@@ -12,7 +12,11 @@
 * [Python Powered Accessibility (GNOME)](https://wiki.gnome.org/Accessibility/PythonPoweredAccessibility)
 * [IAccessible2 API](http://accessibility.linuxfoundation.org/a11yspecs/ia2/docs/html/)
 
-### Cross-platform
+### QT
+
+* [Funq - functional tests for QT](https://github.com/parkouss/funq)
+* [GammaRay](https://github.com/KDAB/GammaRay/wiki/Getting-GammaRay), software introspection tool for QT apps
+
+### Other cross-platform GUIs
 
 * [swWxGuiTesting](http://swwxguitesting.wefi.net/), the GitHub [repo](https://github.com/jralls/wxGuiTesting)
-* [Funq - functional tests for QT](https://github.com/parkouss/funq)
