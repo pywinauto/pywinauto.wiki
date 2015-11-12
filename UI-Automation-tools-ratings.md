@@ -6,7 +6,7 @@
 3. [TestStack.White (C#)](https://github.com/TestStack/White) - 376
 4. [pyautogui](https://github.com/asweigart/pyautogui) - 298
 5. [pyatom](https://github.com/pyatom/pyatom) - 116
-6. [pywinauto](https://github.com/pywinauto/pywinauto) - **83**
+6. [pywinauto](https://github.com/pywinauto/pywinauto) - **84**
 7. [RAutomation (Ruby)](https://github.com/jarmo/RAutomation) - 81
 8. [LDTP cobra](https://github.com/ldtp/cobra) - 58
 9. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 50
