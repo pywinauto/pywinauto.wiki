@@ -1,0 +1,1 @@
+[How come I can't find a Text pattern for Notepad, when Inspect tells me it's there?](http://blogs.msdn.com/b/winuiautomation/archive/2015/10/07/how-come-i-can-t-find-a-text-pattern-for-notepad-when-inspect-tells-me-it-s-there.aspx)
