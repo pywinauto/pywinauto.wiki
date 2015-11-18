@@ -19,6 +19,7 @@
 
 Other QT-related links:
 * [Inter-Process Communication in Qt](http://doc.qt.io/archives/qt-4.7/ipc.html)
+* [QT_USE_NATIVE_WINDOWS=1 or "Native Widgets vs Alien Widgets"](http://stackoverflow.com/questions/26464850/qmdiarea-containing-qmdisubwindows-not-visible-to-accessibility-apis)
 
 ### Other cross-platform GUIs
 
