@@ -24,3 +24,4 @@ Other QT-related links:
 ### Other cross-platform GUIs
 
 * [swWxGuiTesting](http://swwxguitesting.wefi.net/), the GitHub [repo](https://github.com/jralls/wxGuiTesting)
+* [StackOverflow thread about pyGObject etc.](http://stackoverflow.com/questions/12981137/gi-repository-windows)
