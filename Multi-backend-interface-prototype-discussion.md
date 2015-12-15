@@ -19,6 +19,10 @@ pywinauto.backend.set_controls("UIA", UIAElementInfo, ElementWrapper)
 # native only
 pywinauto.backend.set_window("native", NativeElementInfo, HwndWrapper)
 pywinauto.backend.set_controls("native", NativeElementInfo, HwndWrapper)
+
+# empty (current defaults for other platforms)
+pywinauto.backend.set_window("empty", None, None)
+pywinauto.backend.set_controls("empty", None, None)
 ```
 
 ### Entities
