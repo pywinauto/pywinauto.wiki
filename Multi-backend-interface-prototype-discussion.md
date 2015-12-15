@@ -8,7 +8,9 @@ I see the following schema from a user point of view:
 import pywinauto
 
 # mixed backend by default
-pywinauto.backend.info() # prints default (("native", NativeElementInfo, HwndWrapper), ("UIA", UIAElementInfo, ElementWrapper))
+pywinauto.backend.info()
+# prints default settings:
+# (("native", NativeElementInfo, HwndWrapper), ("UIA", UIAElementInfo, ElementWrapper))
 
 # UIA only
 pywinauto.backend.set_window("UIA", UIAElementInfo, ElementWrapper)
