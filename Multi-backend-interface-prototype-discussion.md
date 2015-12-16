@@ -35,10 +35,8 @@ On the other side we can count all possible elements (automation elements and ha
 ```python
 import pywinauto
 
-# mixed backend by default
+# print default settings:
 pywinauto.backend.info()
-# prints default settings:
-# (("native", NativeElementInfo, HwndWrapper), ("UIA", UIAElementInfo, ElementWrapper))
 
 # UIA only
 pywinauto.backend.set("UIA", UIAElementInfo, ElementWrapper)
