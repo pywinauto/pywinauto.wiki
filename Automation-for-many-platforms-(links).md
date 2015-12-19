@@ -4,6 +4,7 @@
 * [UI Automation API for Windows 10](https://msdn.microsoft.com/en-us/library/windows/apps/hh452772.aspx) (MSDN)
 * [Java Access Bridge](http://www.oracle.com/technetwork/articles/javase/index-jsp-136191.html)
   - [Java Access Bridge 2.0.2 Developer's guide](http://docs.oracle.com/javase/accessbridge/2.0.2/index.html)
+* [WinEvents (a.k.a. hooks)](https://msdn.microsoft.com/en-us/library/windows/desktop/dd373868.aspx)
 
 ### Linux
 
