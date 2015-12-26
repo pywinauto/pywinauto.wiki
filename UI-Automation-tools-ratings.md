@@ -27,7 +27,7 @@
 
 ### StackOverflow (number of search results)
 1. [AutoHotKey](http://stackoverflow.com/search?tab=newest&q=AutoHotkey) - 5 255
-2. [AutoIt](http://stackoverflow.com/search?tab=newest&q=AutoIt) - 4 115
+2. [AutoIt](http://stackoverflow.com/search?tab=newest&q=AutoIt) - 4 112
 3. [pywinauto](http://stackoverflow.com/search?tab=newest&q=pywinauto) - 430
 4. [pyautogui](http://stackoverflow.com/search?tab=newest&q=pyautogui) - 92
 5. [RAutomation](http://stackoverflow.com/search?tab=newest&q=RAutomation) - 88
