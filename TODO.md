@@ -9,6 +9,7 @@
 * [ ] 6) Make backend switching application-specific, not global. Expected result: `app = Application(backend="uia").start('WpfApplication1.exe')`.
 
 ### Future big TODOs
-* [ ] Review localization testing functionality (matching history) and write examples.
+* [ ] Review localization testing functionality (matching history) and write examples. [useful link 1](http://www.thinksys.com/blog/key-considerations-in-localization-testing/)
 * [ ] Review optional `tests` sub-package and describe it in the blog.
+* [ ] Write `hooks.py` module and probably related `recorder.py`.
 * [ ] 
