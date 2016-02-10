@@ -8,4 +8,7 @@
 * [ ] 5) Make most of the code PEP-8 complaint. Old native methods should have non-PEP-8 aliases for compatibility reasons.
 * [ ] 6) Make backend switching application-specific, not global. Expected result: `app = Application(backend="uia").start('WpfApplication1.exe')`.
 
-### Future TODOs
+### Future big TODOs
+* [ ] Review localization testing functionality (matching history) and write examples.
+* [ ] Review optional `tests` sub-package and describe it in the blog.
+* [ ] 
