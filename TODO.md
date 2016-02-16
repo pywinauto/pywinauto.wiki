@@ -1,5 +1,5 @@
 ### pywinauto 0.6.0 release
-* [ ] UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"native"` (default) and `"uia"`.
+* [ ] UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"native"` (default) and `"uia"` (new).
 * [ ] Application-specific backend switching.
   - `app = Application(backend="uia").start('WpfApplication1.exe')`
 * [ ] Better PEP-8 compliance.
