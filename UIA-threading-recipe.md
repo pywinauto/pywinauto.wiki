@@ -26,11 +26,9 @@ from pywinauto.controls.UIAWrapper import UIAWrapper
 from pywinauto import backend
 import pythoncom
 
-backend.activate("uia")
-
 def x():
     pythoncom.CoInitialize()
-    app = Application().Start(os.path.join('apps/WPF_samples', u"WpfApplication1.exe"))
+    app = Application(backend="uia").Start(os.path.join('apps/WPF_samples', u"WpfApplication1.exe"))
     dlg = app.WPFSampleApplication
     button = UIAWrapper(dlg.Button.element_info)
     print(type(button))
