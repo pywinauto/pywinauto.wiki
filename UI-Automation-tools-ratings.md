@@ -12,9 +12,11 @@
 9. [Winium.Desktop](https://github.com/2gis/Winium.Desktop) - 57
 10. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 51
 11. [pyautoit](https://github.com/jacexh/pyautoit) - 22
-12. [AXUI](https://github.com/xcgspring/AXUI) - 9
-13. [UISoup](https://github.com/F1ashhimself/UISoup) - 7
-14. [uimap](https://github.com/renorzr/uimap) - 1
+12. [Open HMI Tester (C++)](https://github.com/pedromateo/openhmitester) - 14
+13. [AXUI](https://github.com/xcgspring/AXUI) - 9
+14. [UISoup](https://github.com/F1ashhimself/UISoup) - 7
+15. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 4
+16. [uimap](https://github.com/renorzr/uimap) - 1
 
 ### StackOverflow (number of tagged questions)
 1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 1799 (71.7% answered)
