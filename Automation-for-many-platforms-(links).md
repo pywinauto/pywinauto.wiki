@@ -19,6 +19,10 @@
 * [Python Powered Accessibility (GNOME)](https://wiki.gnome.org/Accessibility/PythonPoweredAccessibility)
 * [IAccessible2 API](http://accessibility.linuxfoundation.org/a11yspecs/ia2/docs/html/)
 
+### OS X
+
+* [How to call Objective C functions and classes using pure ctypes](http://stackoverflow.com/questions/1490039/calling-objective-c-functions-from-python)
+
 ### QT tools
 
 * [Funq - functional tests for QT](https://github.com/parkouss/funq)
