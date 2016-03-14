@@ -15,7 +15,7 @@ thread.start_new_thread(x, ())
 
 Although everything works fine in the MainThread (one thread).
 
-There is an [easy way](http://stackoverflow.com/questions/3246525/why-cant-i-create-a-com-object-in-a-new-thread-in-python) to deal with such problems.  You need to have called `CoInitialize()` before creating a COM object.
+There is an [easy way](http://stackoverflow.com/questions/3246525/why-cant-i-create-a-com-object-in-a-new-thread-in-python) to deal with such problems.  You need to have called `CoInitialize()` before creating a COM object in each new thread.
 
 ```code
 import os
