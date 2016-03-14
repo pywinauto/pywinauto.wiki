@@ -1,6 +1,6 @@
 You may face with `COMError` problem when use "uia" backend in threads.
 
-```code
+```python
 def x():
     app = Application().Start(os.path.join('apps/WPF_samples', u"WpfApplication1.exe"))
     dlg = app.WPFSampleApplication
@@ -17,7 +17,7 @@ Although everything works fine in the MainThread (one thread).
 
 There is an [easy way](http://stackoverflow.com/questions/3246525/why-cant-i-create-a-com-object-in-a-new-thread-in-python) to deal with such problems.  You need to have called `CoInitialize()` before creating a COM object in each new thread.
 
-```code
+```python
 import os
 import time
 import thread
