@@ -1,6 +1,6 @@
 ### Continuous integration
-* [![Build status](https://ci.appveyor.com/api/projects/status/github/pywinauto/pywinauto/branch/master?svg=true&passingText=unit%20tests%20(master)%20-%20OK&pendingText=unit%20tests%20(master)%20-%20running&failingText=unit%20tests%20(master)%20-%20fail)](https://ci.appveyor.com/project/pywinauto/pywinauto)
-* [![Build status](https://ci.appveyor.com/api/projects/status/github/pywinauto/pywinauto/branch/UIA?svg=true&passingText=unit%20tests%20(UIA)%20-%20OK&pendingText=unit%20tests%20(UIA)%20-%20running&failingText=unit%20tests%20(UIA)%20-%20fail)](https://ci.appveyor.com/project/pywinauto/pywinauto)
+* [![Build status](https://ci.appveyor.com/api/projects/status/ykk30v7vcvkmpnoq/branch/master?svg=true&passingText=unit%20tests%20(master)%20-%20OK&pendingText=unit%20tests%20(master)%20-%20running&failingText=unit%20tests%20(master)%20-%20fail)](https://ci.appveyor.com/project/pywinauto/pywinauto)
+* [![Build status](https://ci.appveyor.com/api/projects/status/ykk30v7vcvkmpnoq/branch/UIA?svg=true&passingText=unit%20tests%20(UIA)%20-%20OK&pendingText=unit%20tests%20(UIA)%20-%20running&failingText=unit%20tests%20(UIA)%20-%20fail)](https://ci.appveyor.com/project/pywinauto/pywinauto)
 * [![codecov.io](http://codecov.io/github/pywinauto/pywinauto/coverage.svg?branch=master)](http://codecov.io/github/pywinauto/pywinauto?branch=master)
 * [![Code Issues](http://www.quantifiedcode.com/api/v1/project/9d5d994af16f46a28961f01dfc63091d/badge.svg)](https://www.quantifiedcode.com/app/project/gh:pywinauto:pywinauto)
 
