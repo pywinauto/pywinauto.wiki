@@ -36,3 +36,10 @@ Other QT-related links:
 
 * [swWxGuiTesting](http://swwxguitesting.wefi.net/), the GitHub [repo](https://github.com/jralls/wxGuiTesting)
 * [StackOverflow thread about pyGObject etc.](http://stackoverflow.com/questions/12981137/gi-repository-windows)
+
+### Java Swing and JavaFX GUI automation
+
+* [Marathon](https://github.com/jalian-systems/Marathon)
+* [TestFX](https://github.com/TestFX/TestFX)
+* [Automation](https://github.com/renatoathaydes/Automaton) (Groovy & Java)
+* [swinger](https://github.com/demetriusnunes/swinger) (JRuby, Cucumber-based)
