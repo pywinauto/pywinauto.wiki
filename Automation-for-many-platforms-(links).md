@@ -43,3 +43,4 @@ Other QT-related links:
 * [Automation](https://github.com/renatoathaydes/Automaton) (Groovy & Java) - 48*
 * [swinger](https://github.com/demetriusnunes/swinger) (JRuby, Cucumber-based) - 47*
 * [Marathon](https://github.com/jalian-systems/Marathon) - 31*
+* [swingutils](https://github.com/jython/swingutils) (pure Jython!) - 2*
