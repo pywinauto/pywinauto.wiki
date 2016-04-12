@@ -43,5 +43,11 @@ Other QT-related links:
 * [Automation](https://github.com/renatoathaydes/Automaton) (Groovy & Java) - 48*
 * [swinger](https://github.com/demetriusnunes/swinger) (JRuby, Cucumber-based) - 47*
 * [Marathon](https://github.com/jalian-systems/Marathon) - 31*
-* [swingutils](https://github.com/jython/swingutils) (pure Jython!) - 2*
-* [python-javaobj](https://github.com/tcalmant/python-javaobj) (Java objects serialization) - 7*
+
+* Python-related tools
+  - [swingutils](https://github.com/jython/swingutils) (pure Jython!) - 2*
+  - [python-javaobj](https://github.com/tcalmant/python-javaobj) (Java objects serialization) - 7*
+  - [java2python](https://github.com/natural/java2python/) (library to translate Java source code to Python) - 145*
+  - [javaclass](https://pypi.python.org/pypi/javaclass/0.1) - not sure it's up-to-date
+  - [javaobject](https://github.com/lodevil/javaobject) (one more Java objects serialization library) - 2*
+  - [python-javabridge](https://github.com/LeeKamentsky/python-javabridge) - 22*
