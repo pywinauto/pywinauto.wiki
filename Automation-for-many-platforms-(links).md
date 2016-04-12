@@ -44,3 +44,4 @@ Other QT-related links:
 * [swinger](https://github.com/demetriusnunes/swinger) (JRuby, Cucumber-based) - 47*
 * [Marathon](https://github.com/jalian-systems/Marathon) - 31*
 * [swingutils](https://github.com/jython/swingutils) (pure Jython!) - 2*
+* [python-javaobj](https://github.com/tcalmant/python-javaobj) (Java objects serialization) - 7*
