@@ -39,7 +39,7 @@ Other QT-related links:
 
 ### Java Swing and JavaFX GUI automation
 
-* [Marathon](https://github.com/jalian-systems/Marathon)
-* [TestFX](https://github.com/TestFX/TestFX)
-* [Automation](https://github.com/renatoathaydes/Automaton) (Groovy & Java)
-* [swinger](https://github.com/demetriusnunes/swinger) (JRuby, Cucumber-based)
+* [TestFX](https://github.com/TestFX/TestFX) - 213*
+* [Automation](https://github.com/renatoathaydes/Automaton) (Groovy & Java) - 48*
+* [swinger](https://github.com/demetriusnunes/swinger) (JRuby, Cucumber-based) - 47*
+* [Marathon](https://github.com/jalian-systems/Marathon) - 31*
