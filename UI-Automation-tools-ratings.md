@@ -1,8 +1,8 @@
 (2016, May, 01)
 
 ### GitHub (number of stars)
-1 (2). [AutoHotkey (C++)](https://github.com/Lexikos/AutoHotkey_L/) - 665
-2 (1). [autopy](https://github.com/msanders/autopy/) - 641
+1. [AutoHotkey (C++)](https://github.com/Lexikos/AutoHotkey_L/) - 665
+2. [autopy](https://github.com/msanders/autopy/) - 641
 3. [TestStack.White (C#)](https://github.com/TestStack/White) - 451
 4. [pyautogui](https://github.com/asweigart/pyautogui) - 448
 5. [pywinauto](https://github.com/pywinauto/pywinauto) - **165**
