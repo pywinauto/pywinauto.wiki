@@ -1,22 +1,23 @@
-(2016, April, 01)
+(2016, May, 01)
 
 ### GitHub (number of stars)
-1. [autopy](https://github.com/msanders/autopy/) - 629
-2. [AutoHotkey (C++)](https://github.com/Lexikos/AutoHotkey_L/) - 626
-3. [TestStack.White (C#)](https://github.com/TestStack/White) - 435
-4. [pyautogui](https://github.com/asweigart/pyautogui) - 422
-5. [pywinauto](https://github.com/pywinauto/pywinauto) - **155**
-6. [pyatom](https://github.com/pyatom/pyatom) - 123
-7. [RAutomation (Ruby)](https://github.com/jarmo/RAutomation) - 86
-8. [Winium.Desktop](https://github.com/2gis/Winium.Desktop) - 63
+1 (2). [AutoHotkey (C++)](https://github.com/Lexikos/AutoHotkey_L/) - 665
+2 (1). [autopy](https://github.com/msanders/autopy/) - 641
+3. [TestStack.White (C#)](https://github.com/TestStack/White) - 451
+4. [pyautogui](https://github.com/asweigart/pyautogui) - 448
+5. [pywinauto](https://github.com/pywinauto/pywinauto) - **165**
+6. [pyatom](https://github.com/pyatom/pyatom) - 129
+7. [RAutomation (Ruby)](https://github.com/jarmo/RAutomation) - 87
+8. [Winium.Desktop](https://github.com/2gis/Winium.Desktop) - 73
 9. [LDTP cobra](https://github.com/ldtp/cobra) - 62
 10. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 51
-11. [pyautoit](https://github.com/jacexh/pyautoit) - 24
+11. [pyautoit](https://github.com/jacexh/pyautoit) - 25
 12. [Open HMI Tester (C++)](https://github.com/pedromateo/openhmitester) - 16
 13. [AXUI](https://github.com/xcgspring/AXUI) - 10
-14. [UISoup](https://github.com/F1ashhimself/UISoup) - 7
+14. [UISoup](https://github.com/F1ashhimself/UISoup) - 8
 15. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 4
-16. [uimap](https://github.com/renorzr/uimap) - 1
+16. [winguiauto](https://github.com/arkottke/winguiauto) - 1
+17. [uimap](https://github.com/renorzr/uimap) - 1
 
 ### StackOverflow (number of tagged questions)
 1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 1850 (71.7% answered)
