@@ -46,6 +46,7 @@ Other QT-related links:
 * [Jemmy](http://wiki.netbeans.org/Jemmy) - not on a GitHub
 
 * Python-related tools
+  - [jpype](https://github.com/originell/jpype) - 120* (has C extensions, but working!)
   - [swingutils](https://github.com/jython/swingutils) (pure Jython!) - 2*
   - [python-javaobj](https://github.com/tcalmant/python-javaobj) (Java objects serialization) - 7*
   - [java2python](https://github.com/natural/java2python/) (library to translate Java source code to Python) - 145*
