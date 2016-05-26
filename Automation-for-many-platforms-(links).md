@@ -27,6 +27,8 @@
 
 * [Funq - functional tests for QT](https://github.com/parkouss/funq)
 * [GammaRay](https://github.com/KDAB/GammaRay/wiki/Getting-GammaRay), software introspection tool for QT apps
+* [QT Webdriver](https://github.com/cisco-open-source/qtwebdriver)
+* [QT Monkey](https://github.com/Dushistov/qt_monkey)
 
 Other QT-related links:
 * [Inter-Process Communication in Qt](http://doc.qt.io/archives/qt-4.7/ipc.html)
