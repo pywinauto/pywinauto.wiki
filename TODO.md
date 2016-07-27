@@ -1,8 +1,8 @@
 ### pywinauto 0.6.0 release
-* [ ] UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"native" (default) and "uia"`.
+* [ ] (60% done) UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"native" (default) and "uia"`.
 * [x] Application-specific backend switching.
   - `app = Application(backend="uia").start('WpfApplication1.exe')`
-* [ ] Better PEP-8 compliance.
+* [ ] (80% done) Better PEP-8 compliance.
 * [ ] Documentation issues:
   - [ ] Better index page, supported controls/frameworks, more detailed main example.
   - [ ] Explain 2-level (multilevel?) `WindowSpecification`->wrappers concept ([issue 120](https://github.com/pywinauto/pywinauto/issues/120)).
