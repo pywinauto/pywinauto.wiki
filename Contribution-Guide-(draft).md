@@ -1,7 +1,12 @@
 Contributions to the project are very welcome. There are several recommendations that would help to merge your pull request faster.
 
 ### Run Unit Tests on local machine
-When you've done with a bug fix or with a feature implementation, first make sure the changes do not crash existing tests.
+When you've done with a bug fix or with a feature implementation, make sure the changes do not crash existing tests. The following steps will help to run the tests:
+
+1. Install dependencies with `pip install -U -r dev-requirements.txt`
+2. Run `nosetests --with-coverage --cover-html --cover-html-dir=Coverage_report pywinauto\unittests`
+
+If your OS Windows interface language is not English, you may experience some failures because some tests still use language-dependent `notepad.exe` as an app-under-test. Reducing number of these tests would also be a good contribution.
 
 ### Write Unit Tests for Every New Functionality
 To be done: explain possible problems and best coding practices for the unit tests.
