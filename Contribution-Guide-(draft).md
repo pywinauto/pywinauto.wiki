@@ -24,9 +24,9 @@ It's easy to set them up for your fork.
 3. Go to the GitHub **settings** of your fork and open the **Webhooks and services** page.
 4. Add webhook URLs for every CI service (LandScape can be added in the **Services** section without step 2).
 
-Make sure that your commit doesn't break the tests and doesn't introduce new code style warnings. It will done automatically for pull requests: expand section "Checks" at the bottom of a pull request.
+Make sure that your commit doesn't break the tests and doesn't introduce new code style warnings. Every pull request triggers execution of the connected web hooks. The statuses of unit tests and the code validations can be found under the section "Checks" at the bottom of a pull request.
 
-Sometimes Appveyor detects flaky tests (most of the tests are green, but for 1 or 2 Python versions there are 1-2 red tests). Don't worry too much in this case. We can re-start CI tests if it's really not on your side. Of course we don't ignore this problem. Deep efforts in this direction would also be a great help.
+We still have several flaky unit tests. As a result, sometimes Appveyor detects a couple of failed tests for one or two  Python versions (most of the tests are green but for 1 or 2 Python versions there are 1-2 red tests). Don't worry too much in this case. We can re-start CI tests if it's really not on your side. Of course we don't ignore this problem. Deep efforts in this direction would be also greatly appreciated.
 
 ### Write Unit Tests for Every New Functionality
 To be done: explain possible problems and best coding practices for the unit tests.
