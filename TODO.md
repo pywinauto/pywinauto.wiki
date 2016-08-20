@@ -1,7 +1,8 @@
-### pywinauto 0.6.0 release
+## pywinauto 0.6.0 release
 * [ ] [50% done] UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"native" (default) and "uia"`.
   - [ ] Rename "native" backend to "win32", add more tests for backends.py.
-  - [ ] Implement wrappers covering all the control types:
+  
+  ### Implement wrappers covering all the control types:
     * [ ] Menu, MenuBar, MenuItem, Separator (?)
     * [ ] Group
     * [x] Button, CheckBox, RadioButton
@@ -13,7 +14,7 @@
     * [ ] HeaderItem
     * [ ] Tree, TreeItem
     * [ ] Document
-    * [ ] Window
+    * [ ] Window (a la DialogWrapper)
     * [ ] ToolBar, Separator (?)
     * [ ] SplitButton
     * [ ] Text
@@ -30,6 +31,48 @@
     * [ ] Image
     * [ ] Pane
     * [ ] Custom (?)
+
+  ### Use all the patterns:
+    * [ ] Dock
+    * [x] ExpandCollapse
+    * [ ] GridItem
+    * [ ] Grid
+    * [x] Invoke
+    * [ ] ItemContainer
+    * [ ] LegacyIAccessible (?)
+    * [ ] MulipleView
+    * [ ] RangeValue
+    * [ ] ScrollItem
+    * [ ] Scroll
+    * [ ] SelectionItem
+    * [ ] Selection
+    * [ ] SynchronizedInput
+    * [ ] TableItem
+    * [ ] Table
+    * [ ] Text
+    * [ ] Toggle
+    * [ ] VirtualizedItem
+    * [ ] Value
+    * [ ] Window
+    
+    #### Windows 8 and later
+    * [ ] Annotation
+    * [ ] Drag
+    * [ ] Drop
+    * [ ] ObjectModel
+    * [ ] Spreadsheet
+    * [ ] SpreadsheetItem
+    * [ ] Styles
+    * [ ] TextChild
+    * [ ] TextV2
+    * [ ] TransformV2
+    
+    #### Windows 8.1 and later
+    * [ ] TextEdit
+    
+    #### Windows 10 and later
+    * [ ] CustomNavigation
+
 * [x] Application-specific backend switching.
   - `app = Application(backend="uia").start('WpfApplication1.exe')`
 * [ ] [80% done] Better PEP-8 compliance.
