@@ -1,8 +1,8 @@
 ## pywinauto 0.6.0 release
-* [ ] [50% done] UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"native" (default) and "uia"`.
+* [ ] UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"native" (default) and "uia"`.
   - [ ] Rename "native" backend to "win32", add more tests for backends.py.
   
-  ### Implement wrappers covering all the control types:
+  ### Implement wrappers covering all the control types (30% done):
     * [ ] Menu, MenuBar, MenuItem, Separator (?)
     * [ ] Group
     * [x] Button, CheckBox, RadioButton
@@ -32,28 +32,29 @@
     * [ ] Pane
     * [ ] Custom (?)
 
-  ### Use all the patterns:
+  ### Use all the control patterns
+    #### Windows 7/Vista/XP and later (62% done)
     * [ ] Dock
     * [x] ExpandCollapse
-    * [ ] GridItem
-    * [ ] Grid
+    * [x] GridItem
+    * [x] Grid
     * [x] Invoke
     * [ ] ItemContainer
     * [ ] LegacyIAccessible (?)
     * [ ] MulipleView
-    * [ ] RangeValue
+    * [x] RangeValue
     * [ ] ScrollItem
     * [ ] Scroll
-    * [ ] SelectionItem
-    * [ ] Selection
+    * [x] SelectionItem
+    * [x] Selection
     * [ ] SynchronizedInput
-    * [ ] TableItem
-    * [ ] Table
-    * [ ] Text
-    * [ ] Toggle
+    * [x] TableItem
+    * [x] Table
+    * [x] Text
+    * [x] Toggle
     * [ ] VirtualizedItem
-    * [ ] Value
-    * [ ] Window
+    * [x] Value
+    * [x] Window
     
     #### Windows 8 and later
     * [ ] Annotation
