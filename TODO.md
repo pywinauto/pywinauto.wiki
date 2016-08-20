@@ -1,8 +1,36 @@
 ### pywinauto 0.6.0 release
 * [ ] [60% done] UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"native" (default) and "uia"`.
-  - [ ] Rename "native" backend to "win32", add more tests for backends.py. Probably rename "backends" to "accessibility plugins" (`access="win32"` or `access="uia"`) or use another good word (mode? ui_mode? layer? adapter?).
-  - [ ] Implement UiaMenuWrapper.
-  - [ ] Implement the rest of wrappers/patterns.
+  - [ ] Rename "native" backend to "win32", add more tests for backends.py.
+  - [ ] Implement MenuWrapper for UIA.
+  - [ ] Implement the rest of wrappers covering the number of control types:
+    * [ ] Menu, MenuBar, MenuItem, Separator (?)
+    * [ ] Group
+    * [x] Button, CheckBox, RadioButton
+    * [x] ComboBox
+    * [ ] [80% done] Edit
+    * [x] Tab, TabItem
+    * [x] Slider
+    * [x] List, Header, DataItem, ListItem
+    * [ ] HeaderItem
+    * [ ] Tree, TreeItem
+    * [ ] Document
+    * [ ] Window
+    * [ ] ToolBar, Separator (?)
+    * [ ] SplitButton
+    * [ ] Text
+    * [ ] Table
+    * [ ] Calendar
+    * [ ] Hyperlink
+    * [ ] StatusBar
+    * [ ] SemanticZoom
+    * [ ] ProgressBar
+    * [ ] ScrollBar, Thumb (?)
+    * [ ] ToolTip
+    * [ ] TitleBar, AppBar
+    * [ ] Spinner
+    * [ ] Image
+    * [ ] Pane
+    * [ ] Custom (?)
 * [x] Application-specific backend switching.
   - `app = Application(backend="uia").start('WpfApplication1.exe')`
 * [ ] [80% done] Better PEP-8 compliance.
