@@ -1,8 +1,7 @@
 ### pywinauto 0.6.0 release
-* [ ] [60% done] UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"native" (default) and "uia"`.
+* [ ] [50% done] UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"native" (default) and "uia"`.
   - [ ] Rename "native" backend to "win32", add more tests for backends.py.
-  - [ ] Implement MenuWrapper for UIA.
-  - [ ] Implement the rest of wrappers covering the number of control types:
+  - [ ] Implement wrappers covering all the control types:
     * [ ] Menu, MenuBar, MenuItem, Separator (?)
     * [ ] Group
     * [x] Button, CheckBox, RadioButton
