@@ -21,6 +21,8 @@
 18. [winguiauto](https://github.com/arkottke/winguiauto) - 1
 19. [uimap](https://github.com/renorzr/uimap) - 1
 
+[Aug, 22] [lackey](https://github.com/glitchassassin/lackey) - 196 (pure Python replacement for Sikuli)
+
 ### StackOverflow (number of tagged questions)
 1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 1983 (71.4% answered)
 2. [AutoIt](http://stackoverflow.com/questions/tagged/autoit) - 1322 (64.1% answered)
