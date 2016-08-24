@@ -6,16 +6,16 @@ When you are done with a bug fix or with a feature implementation, make sure the
 1. Install the required dependencies with `pip install -U -r dev-requirements.txt`
 2. Run `nosetests --with-coverage --cover-html --cover-html-dir=Coverage_report pywinauto\unittests`
 
+#### Known problems
 If your OS Windows interface language is not English, you may experience some failures because several tests still use a language-dependent `notepad.exe` as an under-test app. Reducing the number of such tests would also be a valuable contribution.
 
 The whole test suite runs from 10 to 14 minutes. If your changes are very local, you may run smaller test subsets like so:
 ```
 C:\Python27\python.exe .\pywinauto\unittests\test_application.py
 ```
-In any case Appveyor CI will run all tests on many Python versions.
 
 ### Setup Continuous Integration Services for Tests and Code Checks
-Every push to the fork could be checked automatically with CI services (AppVeyor runs all the tests on many Python versions, QuantifiedCode and LandScape.io perform code health checks) in a cloud. While you're driving or sleeping, CI services do the job.
+Every push to the fork could be checked automatically with cloud CI services ([AppVeyor](https://ci.appveyor.com) runs all the tests on many Python versions, [QuantifiedCode](https://www.quantifiedcode.com/) and [LandScape.io](https://landscape.io/) perform code health checks, [codecov.io](https://codecov.io/) aggregates code coverage for all Pythons). While you're driving or sleeping, CI services do the job.
 
 It's easy to set them up for your fork.
 
@@ -26,7 +26,7 @@ It's easy to set them up for your fork.
 
 Make sure that your commit doesn't break the tests and doesn't introduce new code style warnings. Every pull request triggers execution of the connected web hooks. The statuses of unit tests and the code validations can be found under the section "Checks" at the bottom of a pull request.
 
-We still have several flaky unit tests. As a result, sometimes Appveyor detects a couple of failed tests for one or two  Python versions (most of the tests are green but for 1 or 2 Python versions there are 1-2 red tests). Don't worry too much in this case. We can re-start CI tests if it's really not on your side. Of course we don't ignore this problem. Deep efforts in this direction would be also greatly appreciated.
+We still have several flaky unit tests. As a result, sometimes Appveyor detects a couple of failed tests for one or two  Python versions (most of the tests are green but for 1 or 2 Python versions there are 1-2 red tests). Don't worry too much in this case. We can re-start CI tests if it's really not on your side. We don't ignore this problem. Deep efforts in this direction would also be highly appreciated.
 
 ### Write Unit Tests for Every New Functionality
 To be done: explain possible problems and best coding practices for the unit tests.
