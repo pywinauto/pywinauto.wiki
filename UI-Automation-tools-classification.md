@@ -1,4 +1,4 @@
-# Automation approach
+## Automation approach
 Three main techniques can be used for GUI automation.
 
  1. Coordinate method.
@@ -10,10 +10,10 @@ Three main techniques can be used for GUI automation.
 | Cross-platform  | **OK**                |  **OK**               | hard to impl. |
 | Reliability     | very low              | low-to-medium         | **reliable**  |
 
-# Known open source tools classification (approach based)
+## Known open source tools classification (approach based)
 
-| Tool      | Coordinate method     | Image based technique | Accessibility | requires compilation |
-|-----------|-----------------------|-----------------------|---------------|----------------------|
-| autopy    | Yes (Win, Lin, OS X)  | Partially             | No            | Yes                  |
-| PyAutoGUI | Yes (Win, Lin, OS X)  | **Yes**               | No            | **No**               |
-| pywinauto | Yes (Win, Lin)        | No                    | **Yes** (Win) | **No**               |
+| Tool      | Coordinate method   | Image based technique | Accessibility | requires compilation |
+|-----------|---------------------|-----------------------|---------------|----------------------|
+| autopy    | Yes (Win,Lin,OS X)  | Partially             | No            | Yes                  |
+| PyAutoGUI | Yes (Win,Lin,OS X)  | **Yes**               | No            | **No**               |
+| pywinauto | Yes (Win,Lin)       | No                    | **Yes** (Win) | **No**               |
