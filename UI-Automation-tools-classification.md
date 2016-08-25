@@ -15,9 +15,9 @@ Three main techniques can be used for GUI automation.
 
 | Tool      | Coordinate method   | Image based technique | Accessibility | requires compilation |
 |-----------|---------------------|-----------------------|---------------|----------------------|
-| autopy    | Yes (Win,Lin,OS X)  | Partially             | No            | Yes                  |
-| PyAutoGUI | Yes (Win,Lin,OS X)  | **Yes**               | No            | **No**               |
-| pywinauto | Yes (Win,Lin)       | No                    | **Yes** (Win) | **No**               |
+| autopy    | Yes (Win, Lin, OSX) | Partially             | No            | Yes                  |
+| PyAutoGUI | Yes (Win, Lin, OSX) | **Yes**               | No            | **No**               |
+| pywinauto | Yes (Win, Lin)      | No                    | **Yes** (Win) | **No**               |
 | pyatom    | Yes (OS X)          | No                    | **Yes** (OS X)| Yes                  |
 | pyautoit  | Yes (Win)           | No                    | Win32API only | **No**               |
 | lackey    | Yes (Win)           | **Yes**               | No            | **No**               |
