@@ -8,7 +8,8 @@ Three main techniques can be used for GUI automation.
 |                 | Coordinate method     | Image based technique | Accessibility |
 |-----------------|-----------------------|-----------------------|---------------|
 | Cross-platform  | **OK**                |  **OK**               | hard to impl. |
-| Reliability     | very low              | low-to-medium         | **reliable**  |
+| Reliability     | very low              | low-to-medium         | **OK**        |
+| Text based      | No                    | No                    | **OK**        |
 
 ## Known open source tools classification (approach based)
 
