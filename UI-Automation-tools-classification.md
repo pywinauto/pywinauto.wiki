@@ -1,4 +1,4 @@
-## Automation approach
+### Automation approach
 Three main techniques can be used for GUI automation.
 
  1. Coordinate method.
@@ -11,7 +11,7 @@ Three main techniques can be used for GUI automation.
 | Reliability     | very low              | low-to-medium         | **OK**        |
 | Text based      | No                    | No                    | **OK**        |
 
-## Known Python open source tools classification (approach based)
+### Known Python open source tools classification (approach based)
 
 | Tool      | Coordinate method   | Image based technique | Accessibility | requires compilation |
 |-----------|---------------------|-----------------------|---------------|----------------------|
