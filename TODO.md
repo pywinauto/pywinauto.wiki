@@ -2,35 +2,25 @@
 * [ ] UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"native" (default) and "uia"`.
   - [ ] Rename "native" backend to "win32", add more tests for backends.py.
   
-  ### Implement wrappers covering all the control types (30% done):
+  ### Implement wrappers covering all the control types:
     * [ ] Menu, MenuBar, MenuItem, Separator (?)
-    * [ ] Group
     * [x] Button, CheckBox, RadioButton
     * [x] ComboBox
     * [ ] [80% done] Edit
     * [x] Tab, TabItem
     * [x] Slider
     * [x] List, Header, DataItem, ListItem
-    * [ ] HeaderItem
     * [ ] Tree, TreeItem
+    * [ ] ToolBar, Separator (?)
+    * [ ] Table
+    * [ ] ToolTip
+    * [ ] StatusBar, ProgressBar
+    * [ ] HeaderItem
     * [ ] Document
     * [ ] Window (a la DialogWrapper)
-    * [ ] ToolBar, Separator (?)
-    * [ ] SplitButton
-    * [ ] Text
-    * [ ] Table
-    * [ ] Calendar
-    * [ ] Hyperlink
-    * [ ] StatusBar
-    * [ ] SemanticZoom
-    * [ ] ProgressBar
-    * [ ] ScrollBar, Thumb (?)
-    * [ ] ToolTip
-    * [ ] TitleBar, AppBar
-    * [ ] Spinner
-    * [ ] Image
-    * [ ] Pane
-    * [ ] Custom (?)
+    * [ ] Calendar, Group, Hyperlink, SemanticZoom, ScrollBar, Thumb (?), SplitButton
+    * [ ] TitleBar, AppBar, Spinner
+    * [ ] Text, Image, Pane, Custom (?)
 
   ### Use all the control patterns
     #### Windows 7/Vista/XP and later (62% done)
