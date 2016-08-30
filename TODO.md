@@ -1,6 +1,15 @@
 ## pywinauto 0.6.0 release
 * [ ] UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"native" (default) and "uia"`.
   - [ ] Rename "native" backend to "win32", add more tests for backends.py.
+* [x] Application-specific backend switching.
+  - `app = Application(backend="uia").start('WpfApplication1.exe')`
+* [ ] [80% done] Better PEP-8 compliance.
+* [ ] Documentation issues:
+  - [ ] Debugging tips and tricks (print_control_identifiers, wrapper_object etc.).
+  - [ ] Better index page, supported controls/frameworks, more detailed main example.
+  - [ ] Explain 2-level (multilevel?) `WindowSpecification`->wrappers concept ([issue 120](https://github.com/pywinauto/pywinauto/issues/120)).
+  - [ ] Enrich the docs for menu ([issue 130](https://github.com/pywinauto/pywinauto/issues/130)).
+  - [ ] Explain that menu item is not a wrapper or WindowSpecification object.
   
   ### Implement wrappers covering all the control types:
     * [ ] Menu, MenuBar, MenuItem, Separator (?)
@@ -63,15 +72,6 @@
     #### Windows 10 and later
     * [ ] CustomNavigation
 
-* [x] Application-specific backend switching.
-  - `app = Application(backend="uia").start('WpfApplication1.exe')`
-* [ ] [80% done] Better PEP-8 compliance.
-* [ ] Documentation issues:
-  - [ ] Debugging tips and tricks (print_control_identifiers, wrapper_object etc.).
-  - [ ] Better index page, supported controls/frameworks, more detailed main example.
-  - [ ] Explain 2-level (multilevel?) `WindowSpecification`->wrappers concept ([issue 120](https://github.com/pywinauto/pywinauto/issues/120)).
-  - [ ] Enrich the docs for menu ([issue 130](https://github.com/pywinauto/pywinauto/issues/130)).
-  - [ ] Explain that menu item is not a wrapper or WindowSpecification object.
 
 ### Future big TODOs
 * [ ] Review localization testing functionality (matching history) and write examples. [useful link 1](http://www.thinksys.com/blog/key-considerations-in-localization-testing/)
