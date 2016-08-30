@@ -23,6 +23,7 @@
     * [ ] Text, Image, Pane, Custom (?)
 
   ### Use all the control patterns
+
     #### Windows 7/Vista/XP and later (62% done)
     * [ ] Dock
     * [x] ExpandCollapse
