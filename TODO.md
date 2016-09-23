@@ -12,7 +12,7 @@
   - [ ] Explain that menu item is not a wrapper or WindowSpecification object.
   
   ### Implement wrappers covering all the control types:
-    * [ ] Menu, MenuBar, MenuItem, Separator (?)
+    * [x] Menu, MenuBar, MenuItem
     * [x] Button, CheckBox, RadioButton
     * [x] ComboBox
     * [ ] [80% done] Edit
