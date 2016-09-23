@@ -1,6 +1,6 @@
 ## pywinauto 0.6.0 release
-* [ ] UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"native" (default) and "uia"`.
-  - [ ] Rename "native" backend to "win32", add more tests for backends.py.
+* [ ] UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"win32" (default) and "uia"`.
+  - [x] Rename "native" backend to "win32", add more tests for backend.py.
 * [x] Application-specific backend switching.
   - `app = Application(backend="uia").start('WpfApplication1.exe')`
 * [ ] [80% done] Better PEP-8 compliance.
@@ -8,8 +8,8 @@
   - [ ] Debugging tips and tricks (print_control_identifiers, wrapper_object etc.).
   - [ ] Better index page, supported controls/frameworks, more detailed main example.
   - [ ] Explain 2-level (multilevel?) `WindowSpecification`->wrappers concept ([issue 120](https://github.com/pywinauto/pywinauto/issues/120)).
-  - [ ] Enrich the docs for menu ([issue 130](https://github.com/pywinauto/pywinauto/issues/130)).
-  - [ ] Explain that menu item is not a wrapper or WindowSpecification object.
+  - [x] Enrich the docs for menu ([issue 130](https://github.com/pywinauto/pywinauto/issues/130)).
+  - [ ] Explain that native menu item is not a wrapper or WindowSpecification object.
   
   ### Implement wrappers covering all the control types:
     * [x] Menu, MenuBar, MenuItem
