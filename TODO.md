@@ -10,19 +10,21 @@
   - [ ] Explain 2-level (multilevel?) `WindowSpecification`->wrappers concept ([issue 120](https://github.com/pywinauto/pywinauto/issues/120)).
   - [x] Enrich the docs for menu ([issue 130](https://github.com/pywinauto/pywinauto/issues/130)).
   - [ ] Explain that native menu item is not a wrapper or WindowSpecification object.
+
+  [Control Types to Patterns matrix at MSDN](https://msdn.microsoft.com/en-us/library/ms750574.aspx).
   
   ### Implement wrappers covering all the control types:
     * [x] Menu, MenuBar, MenuItem
     * [x] Button, CheckBox, RadioButton
-    * [x] ComboBox
-    * [ ] [80% done] Edit
+    * [x] ComboBox (except multi-selection)
+    * [x] Edit
     * [x] Tab, TabItem
     * [x] Slider
     * [x] List, Header, DataItem, ListItem
     * [ ] Tree, TreeItem
-    * [ ] ToolBar, Separator (?)
+    * [x] ToolBar
     * [ ] Table
-    * [ ] ToolTip
+    * [x] ToolTip
     * [ ] StatusBar, ProgressBar
     * [ ] HeaderItem
     * [ ] Document
