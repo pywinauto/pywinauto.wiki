@@ -52,7 +52,7 @@
     * [x] Table
     * [x] Text
     * [x] Toggle
-    * [ ] VirtualizedItem
+    * [x] VirtualizedItem
     * [x] Value
     * [x] Window
     
@@ -77,6 +77,6 @@
 
 ### Future big TODOs
 * [ ] Review localization testing functionality (matching history) and write examples. [useful link 1](http://www.thinksys.com/blog/key-considerations-in-localization-testing/)
-* [ ] Review optional `tests` sub-package and describe it in the blog.
+* [ ] Review optional `tests` sub-package and describe it in the docs/blog; maybe add some more tests.
 * [ ] [30% done] Write `hooks.py` module and probably related `recorder.py`.
-* [ ] Java/Swing support (probably using [python-javabridge](https://github.com/LeeKamentsky/python-javabridge)).
+* [ ] Java Swing/AWT support (probably using [python-javabridge](https://github.com/LeeKamentsky/python-javabridge) or [JPype](https://github.com/originell/jpype)).
