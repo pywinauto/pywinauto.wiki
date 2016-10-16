@@ -21,7 +21,7 @@
     * [x] Tab, TabItem
     * [x] Slider
     * [x] List, Header, DataItem, ListItem
-    * [ ] Tree, TreeItem
+    * [x] Tree, TreeItem
     * [x] ToolBar
     * [ ] Table
     * [x] ToolTip
@@ -43,7 +43,7 @@
     * [ ] LegacyIAccessible (?)
     * [ ] MulipleView
     * [x] RangeValue
-    * [ ] ScrollItem
+    * [x] ScrollItem
     * [ ] Scroll
     * [x] SelectionItem
     * [x] Selection
@@ -79,4 +79,4 @@
 * [ ] Review localization testing functionality (matching history) and write examples. [useful link 1](http://www.thinksys.com/blog/key-considerations-in-localization-testing/)
 * [ ] Review optional `tests` sub-package and describe it in the docs/blog; maybe add some more tests.
 * [ ] [30% done] Write `hooks.py` module and probably related `recorder.py`.
-* [ ] Java Swing/AWT support (probably using [python-javabridge](https://github.com/LeeKamentsky/python-javabridge) or [JPype](https://github.com/originell/jpype)).
+* [ ] Java Swing/AWT support (probably using [JPype](https://github.com/originell/jpype)).
