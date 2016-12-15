@@ -13,14 +13,15 @@
 10. [RAutomation (Ruby)](https://github.com/jarmo/RAutomation) - 92
 11. [LDTP cobra](https://github.com/ldtp/cobra) - 65
 12. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 55
-13. [pyautoit](https://github.com/jacexh/pyautoit) - 41
-14. [Python-UIAutomation-for-Windows](https://github.com/yinkaisheng/Python-UIAutomation-for-Windows) - 38
-15. [Open HMI Tester (C++)](https://github.com/pedromateo/openhmitester) - 21
-16. [AXUI](https://github.com/xcgspring/AXUI) - 18
-17. [UISoup](https://github.com/F1ashhimself/UISoup) - 11
-18. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 6
-19. [uimap](https://github.com/renorzr/uimap) - 2
-20. [winguiauto](https://github.com/arkottke/winguiauto) - 1
+13. [appium-for-mac](https://github.com/appium/appium-for-mac) - 42
+14. [pyautoit](https://github.com/jacexh/pyautoit) - 41
+15. [Python-UIAutomation-for-Windows](https://github.com/yinkaisheng/Python-UIAutomation-for-Windows) - 38
+16. [Open HMI Tester (C++)](https://github.com/pedromateo/openhmitester) - 21
+17. [AXUI](https://github.com/xcgspring/AXUI) - 18
+18. [UISoup](https://github.com/F1ashhimself/UISoup) - 11
+19. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 6
+20. [uimap](https://github.com/renorzr/uimap) - 2
+21. [winguiauto](https://github.com/arkottke/winguiauto) - 1
 
 ### StackOverflow (number of tagged questions)
 1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 2097 (71.7% answered)
