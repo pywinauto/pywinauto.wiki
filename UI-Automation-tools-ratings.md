@@ -18,10 +18,11 @@
 15. [pyautoit](https://github.com/jacexh/pyautoit) - 43
 16. [Open HMI Tester (C++)](https://github.com/pedromateo/openhmitester) - 22
 17. [AXUI](https://github.com/xcgspring/AXUI) - 18
-18. [UISoup](https://github.com/F1ashhimself/UISoup) - 11
-19. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 6
-20. [uimap](https://github.com/renorzr/uimap) - 2
-21. [winguiauto](https://github.com/arkottke/winguiauto) - 1
+18. [DelphiUIAutomation](https://github.com/jhc-systems/DelphiUIAutomation) - 16
+19. [UISoup](https://github.com/F1ashhimself/UISoup) - 11
+20. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 6
+21. [uimap](https://github.com/renorzr/uimap) - 2
+22. [winguiauto](https://github.com/arkottke/winguiauto) - 1
 
 ### StackOverflow (number of tagged questions)
 1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 2174 (71.4% answered)
