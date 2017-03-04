@@ -17,7 +17,7 @@ Three main techniques can be used for GUI automation.
 |-----------|---------------------|-----------------------|---------------|----------------------|
 | autopy    | Yes (Win, Lin, OSX) | Partially             | No            | Yes                  |
 | PyAutoGUI | Yes (Win, Lin, OSX) | **Yes**               | No            | **No**               |
-| pywinauto | Yes (Win, Lin)      | No                    | **Yes** (Win) | **No**               |
+| pywinauto | Yes (Win, Lin)      | No                    | **Yes** (Win32,UIA) | **No**               |
 | pyatom    | Yes (OS X)          | No                    | **Yes** (OS X)| Yes                  |
 | pyautoit  | Yes (Win)           | No                    | Win32API only | **No**               |
 | lackey    | Yes (Win)           | **Yes**               | No            | **No**               |
