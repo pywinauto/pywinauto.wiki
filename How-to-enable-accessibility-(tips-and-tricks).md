@@ -1,5 +1,5 @@
 ### About privileges (Windows)
-* Setting `UIAccess="true"` in the Application Manifest File is required on Win8+.
+* Setting `UIAccess="true"` in the Application Manifest File is required on Win8+. For Python it usually means you need to run the script as Administrator.
  - See [Security Considerations for Assistive Technologies](https://msdn.microsoft.com/en-US/library/windows/desktop/ee671610(v=vs.85).aspx).
 
 ### QT (Windows)
