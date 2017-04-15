@@ -1,5 +1,11 @@
-## pywinauto 0.6.0 release
-* [ ] UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"win32" (default) and "uia"`.
+## Steps to make pywinauto true cross-platform
+* [ ] Remove Win32 dependencies from classes `Application` and `WindowSpecification` (or make these dependencies platform-optional).
+* [ ] Implement AT-SPI support on Linux (using native `libatspi.so` and `ctypes`).
+* [ ] Implement MacOS-specific `mouse.py` and `keyboard.py`.
+* [ ] Implement Apple Accessibility API support on MacOS.
+
+## pywinauto 0.6.x releases
+* [x] UI Automation API support (WPF, WinForms, Qt, browsers). Available backends: `"win32" (default) and "uia"`.
   - [x] Rename "native" backend to "win32", add more tests for backend.py.
 * [x] Application-specific backend switching.
   - `app = Application(backend="uia").start('WpfApplication1.exe')`
