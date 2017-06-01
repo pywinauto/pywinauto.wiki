@@ -21,10 +21,11 @@
 18. [AXUI](https://github.com/xcgspring/AXUI) - 21
 19. [DelphiUIAutomation](https://github.com/jhc-systems/DelphiUIAutomation) - 20
 20. [PyUIA](https://github.com/imsardine/pyuia) - 19
-21. [UISoup](https://github.com/F1ashhimself/UISoup) - 11
-22. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 8
-23. [uimap](https://github.com/renorzr/uimap) - 2
-24. [winguiauto](https://github.com/arkottke/winguiauto) - 1
+21. [Java wrapper for UIAutomation](https://github.com/mmarquee/ui-automation) - 16
+22. [UISoup](https://github.com/F1ashhimself/UISoup) - 11
+23. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 8
+24. [uimap](https://github.com/renorzr/uimap) - 2
+25. [winguiauto](https://github.com/arkottke/winguiauto) - 1
 
 ### StackOverflow (number of tagged questions)
 1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 2326 (71.5% answered)
