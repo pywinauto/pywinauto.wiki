@@ -51,9 +51,10 @@
 7. [autopy](http://stackoverflow.com/search?tab=newest&q=autopy) - 100
 8. [Lackey](http://stackoverflow.com/search?tab=newest&q=lackey) - 62 (many results are irrelevant)
 9. [LDTP](http://stackoverflow.com/search?tab=newest&q=LDTP) - 49
-10. [pyatom](http://stackoverflow.com/search?tab=newest&q=pyatom) - 24
-11. [WinAppDriver](https://stackoverflow.com/search?tab=newest&q=WinAppDriver) - 22
-12. [fMBT](http://stackoverflow.com/search?q=fMBT) - 3
+10. [Winium](https://stackoverflow.com/search?tab=newest&q=Winium) - 28
+11. [pyatom](http://stackoverflow.com/search?tab=newest&q=pyatom) - 24
+12. [WinAppDriver](https://stackoverflow.com/search?tab=newest&q=WinAppDriver) - 22
+13. [fMBT](http://stackoverflow.com/search?q=fMBT) - 3
 
 ### "Is Project Maintained"
 1. [sikuli](https://github.com/sikuli/sikuli) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/sikuli/sikuli.svg)](http://isitmaintained.com/project/sikuli/sikuli "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/sikuli/sikuli.svg)](http://isitmaintained.com/project/sikuli/sikuli "Percentage of issues still open")
