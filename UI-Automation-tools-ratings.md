@@ -18,15 +18,16 @@
 15. [appium-for-mac](https://github.com/appium/appium-for-mac) - 57
 16. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 55
 17. [pyautoit](https://github.com/jacexh/pyautoit) - 47
-18. [Open HMI Tester (C++)](https://github.com/pedromateo/openhmitester) - 27
-19. [AXUI](https://github.com/xcgspring/AXUI) - 21
-20. [DelphiUIAutomation](https://github.com/jhc-systems/DelphiUIAutomation) - 20
-21. [PyUIA](https://github.com/imsardine/pyuia) - 19
-22. [Java wrapper for UIAutomation](https://github.com/mmarquee/ui-automation) - 16
-23. [UISoup](https://github.com/F1ashhimself/UISoup) - 11
-24. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 8
-25. [uimap](https://github.com/renorzr/uimap) - 2
-26. [winguiauto](https://github.com/arkottke/winguiauto) - 1
+18. [LDTP v2](https://github.com/ldtp/ldtp2) - 46
+19. [Open HMI Tester (C++)](https://github.com/pedromateo/openhmitester) - 27
+20. [AXUI](https://github.com/xcgspring/AXUI) - 21
+21. [DelphiUIAutomation](https://github.com/jhc-systems/DelphiUIAutomation) - 20
+22. [PyUIA](https://github.com/imsardine/pyuia) - 19
+23. [Java wrapper for UIAutomation](https://github.com/mmarquee/ui-automation) - 16
+24. [UISoup](https://github.com/F1ashhimself/UISoup) - 11
+25. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 8
+26. [uimap](https://github.com/renorzr/uimap) - 2
+27. [winguiauto](https://github.com/arkottke/winguiauto) - 1
 
 ### StackOverflow (number of tagged questions)
 1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 2326 (71.5% answered)
