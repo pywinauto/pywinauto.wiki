@@ -12,6 +12,9 @@
 9. [Python-UIAutomation-for-Windows](https://github.com/yinkaisheng/Python-UIAutomation-for-Windows) - 188
 10. [Winium.Desktop (C#)](https://github.com/2gis/Winium.Desktop) - 163
 11. [pyatom](https://github.com/pyatom/pyatom) - 147
+
+(new) [FlaUI](https://github.com/Roemer/FlaUI) - 101 (on December, 18)
+
 12. [RAutomation (Ruby)](https://github.com/jarmo/RAutomation) - 92
 13. [LDTP cobra](https://github.com/ldtp/cobra) - 76
 14. [appium-for-mac](https://github.com/appium/appium-for-mac) - 72
