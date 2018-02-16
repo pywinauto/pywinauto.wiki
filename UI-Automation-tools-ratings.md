@@ -20,6 +20,9 @@
 17. [fMBT](https://github.com/01org/fMBT) - 65
 18. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 54
 19. [LDTP v2](https://github.com/ldtp/ldtp2) - 52
+
+(new) [au3_uiautomation](https://github.com/jvanegmond/au3_uiautomation) - 32
+
 20. [Open HMI Tester (C++)](https://github.com/pedromateo/openhmitester) - 31
 21. [Java wrapper for UIAutomation](https://github.com/mmarquee/ui-automation) - 30
 22. [AXUI](https://github.com/xcgspring/AXUI) - 27
