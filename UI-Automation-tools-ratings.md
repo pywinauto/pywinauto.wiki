@@ -28,8 +28,9 @@
 25. [PyUIA](https://github.com/imsardine/pyuia) - 22
 26. [UISoup](https://github.com/F1ashhimself/UISoup) - 15
 27. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 11
-28. [uimap](https://github.com/renorzr/uimap) - 2
-29. [winguiauto](https://github.com/arkottke/winguiauto) - 1
+28. [pyatspi2](https://github.com/GNOME/pyatspi2) - 6
+29. [uimap](https://github.com/renorzr/uimap) - 2
+30. [winguiauto](https://github.com/arkottke/winguiauto) - 1
 
 ### StackOverflow (number of tagged questions)
 1. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 2628 (73.4% answered)
