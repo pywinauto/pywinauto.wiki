@@ -4,6 +4,7 @@
 1. [pyautogui](https://github.com/asweigart/pyautogui) - 1 907 (+77)
 2. [AutoHotkey (C++)](https://github.com/Lexikos/AutoHotkey_L/) - 1 850 (+47)
 3. [sikuli](https://github.com/sikuli/sikuli) - 1 473 (+19)   &nbsp; &nbsp; &nbsp; ([SikuliX-2014](https://github.com/RaiMan/SikuliX-2014) - 836, [SikuliX2](https://github.com/RaiMan/SikuliX2) - 528)
+ * [Appium Desktop](https://github.com/appium/appium-desktop) - 1 039 (Aug, 08)
 4. [pywinauto](https://github.com/pywinauto/pywinauto) - **993** (+56)
 5. [autopy-legacy](https://github.com/autopilot-rs/autopy-legacy) - 860 ([autopy](https://github.com/autopilot-rs/autopy) (Rust+Python) - 149 (+20))
 6. [TestStack.White (C#)](https://github.com/TestStack/White) - 837
