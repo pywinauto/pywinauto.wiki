@@ -34,36 +34,38 @@
 30. [winguiauto](https://github.com/arkottke/winguiauto) - 1
 
 ### StackOverflow (number of tagged questions)
-1. [Appium](https://stackoverflow.com/questions/tagged/Appium) - 4532 (39.3% answered)
+1. [Appium](https://stackoverflow.com/questions/tagged/Appium) - 4532 (39.3% answered) (includes mobile related audience)
 2. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 2811 (71.7% answered)
 3. [AutoIt](http://stackoverflow.com/questions/tagged/autoit) - 1618 (65.1% answered)
 4. [sikuli](http://stackoverflow.com/questions/tagged/sikuli) - 701 (53.2% answered)
 5. [pywinauto](http://stackoverflow.com/questions/tagged/pywinauto) - **385** (59.5% answered)
 6. [pyautogui](http://stackoverflow.com/questions/tagged/pyautogui) - 308 (37.0% answered)
 7. [White](http://stackoverflow.com/questions/tagged/white) - 221 (61.5% answered)
-8. [WinAppDriver](https://stackoverflow.com/questions/tagged/WinAppDriver) - 22 (22.7% answered)
-9. [RAutomation](http://stackoverflow.com/questions/tagged/RAutomation) - 20 (75.0% answered)
-10. [autopy](http://stackoverflow.com/questions/tagged/autopy) - 19 (52.6% answered)
-11. [pyatom](http://stackoverflow.com/questions/tagged/pyatom) - 8 (37.5% answered)
-12. [lackey](http://stackoverflow.com/questions/tagged/lackey) - 2 (100.0% answered)
+8. [Appium Desktop](https://stackoverflow.com/questions/tagged/appium-desktop) - 32 (28.1% answered)
+9. [WinAppDriver](https://stackoverflow.com/questions/tagged/WinAppDriver) - 22 (22.7% answered)
+10. [RAutomation](http://stackoverflow.com/questions/tagged/RAutomation) - 20 (75.0% answered)
+11. [autopy](http://stackoverflow.com/questions/tagged/autopy) - 19 (52.6% answered)
+12. [pyatom](http://stackoverflow.com/questions/tagged/pyatom) - 8 (37.5% answered)
+13. [lackey](http://stackoverflow.com/questions/tagged/lackey) - 2 (100.0% answered)
 
 ### StackOverflow (number of search results)
-1. [Appium](https://stackoverflow.com/search?tab=newest&q=Appium) - 11 223
+1. [Appium](https://stackoverflow.com/search?tab=newest&q=Appium) - 11 223 (includes mobile related audience)
 2. [AutoHotKey](http://stackoverflow.com/search?tab=newest&q=AutoHotkey) - 8 052
 3. [AutoIt](http://stackoverflow.com/search?tab=newest&q=AutoIt) - 5 717
 4. [sikuli](http://stackoverflow.com/search?tab=newest&q=sikuli) - 2 388
 5. [pywinauto](http://stackoverflow.com/search?tab=newest&q=pywinauto) - **1 044**
 6. [pyautogui](http://stackoverflow.com/search?tab=newest&q=pyautogui) - 1 012
-7. [autopy](http://stackoverflow.com/search?tab=newest&q=autopy) - 106
-8. [RAutomation](http://stackoverflow.com/search?tab=newest&q=RAutomation) - 105
-9. [Winium](https://stackoverflow.com/search?tab=newest&q=Winium) - 81
-10. [Lackey](http://stackoverflow.com/search?tab=newest&q=lackey) - 67 (many results are irrelevant)
-11. [WinAppDriver](https://stackoverflow.com/search?tab=newest&q=WinAppDriver) - 57
-12. [LDTP](http://stackoverflow.com/search?tab=newest&q=LDTP) - 52
-13. [pyatom](http://stackoverflow.com/search?tab=newest&q=pyatom) - 26
-14. [pyatspi](https://stackoverflow.com/search?q=pyatspi) - 19
-15. [FlaUI](https://stackoverflow.com/search?tab=newest&q=FlaUI) - 13
-16. [fMBT](http://stackoverflow.com/search?q=fMBT) - 5
+7. [Appium Desktop](https://stackoverflow.com/search?q=appium-desktop) - 402
+8. [autopy](http://stackoverflow.com/search?tab=newest&q=autopy) - 106
+9. [RAutomation](http://stackoverflow.com/search?tab=newest&q=RAutomation) - 105
+10. [Winium](https://stackoverflow.com/search?tab=newest&q=Winium) - 81
+11. [Lackey](http://stackoverflow.com/search?tab=newest&q=lackey) - 67 (many results are irrelevant)
+12. [WinAppDriver](https://stackoverflow.com/search?tab=newest&q=WinAppDriver) - 57
+13. [LDTP](http://stackoverflow.com/search?tab=newest&q=LDTP) - 52
+14. [pyatom](http://stackoverflow.com/search?tab=newest&q=pyatom) - 26
+15. [pyatspi](https://stackoverflow.com/search?q=pyatspi) - 19
+16. [FlaUI](https://stackoverflow.com/search?tab=newest&q=FlaUI) - 13
+17. [fMBT](http://stackoverflow.com/search?q=fMBT) - 5
 
 ### "Is Project Maintained"
 1. [pyautogui](https://github.com/asweigart/pyautogui) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/asweigart/pyautogui.svg)](http://isitmaintained.com/project/asweigart/pyautogui "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/asweigart/pyautogui.svg)](http://isitmaintained.com/project/asweigart/pyautogui "Percentage of issues still open")
