@@ -1,4 +1,4 @@
-(2018, October, 02)
+(2018, November, 01)
 
 ### GitHub (number of stars)
 1. [AutoHotkey (C++)](https://github.com/Lexikos/AutoHotkey_L/) - 2 146 (+106)
