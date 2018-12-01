@@ -19,12 +19,16 @@ export QT_ACCESSIBILITY=1
 ```
 Got from [here](https://www.freedesktop.org/wiki/Accessibility/AT-SPI2/).
 
-### How to implement accessibility on app side
+## How to implement accessibility on app side
+
+### MS AA (Active Accessibility)
 * [Part 1: Using Dynamic Annotation](https://msdn.microsoft.com/en-us/library/windows/desktop/cc307286.aspx)
 * [Part 2: Implementing MSAA for a Simple Control](https://msdn.microsoft.com/en-us/library/windows/desktop/cc307844.aspx)
 * [Part 3: Implementing MSAA for a Complex Control](https://msdn.microsoft.com/en-us/library/windows/desktop/cc307847.aspx)
 * [Part 5: Using IAccessibleEx to Add UI Automation Support to a Custom Control](https://msdn.microsoft.com/en-us/library/windows/desktop/cc307850.aspx)
 * [How Servers Implement Child IDs](https://docs.microsoft.com/en-us/windows/desktop/winauto/how-servers-implement-child-ids)
 
+### UI Automation server side
+* [UI Automation Provider Programmer's Guide](https://docs.microsoft.com/en-us/windows/desktop/WinAuto/uiauto-providerportal)
 
 (feel free to add another tricks)
