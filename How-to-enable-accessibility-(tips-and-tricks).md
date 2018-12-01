@@ -33,5 +33,6 @@ Got from [here](https://www.freedesktop.org/wiki/Accessibility/AT-SPI2/).
 
 ### UI Automation client side
 * [UI Automation Client Programmer's Guide](https://docs.microsoft.com/en-us/windows/desktop/WinAuto/uiauto-clientportal)
+* [Working with Virtualized Items](https://docs.microsoft.com/en-us/windows/desktop/winauto/uiauto-workingwithvirtualizeditems)
 
 (feel free to add another tricks)
