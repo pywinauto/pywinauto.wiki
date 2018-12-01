@@ -31,4 +31,7 @@ Got from [here](https://www.freedesktop.org/wiki/Accessibility/AT-SPI2/).
 ### UI Automation server side
 * [UI Automation Provider Programmer's Guide](https://docs.microsoft.com/en-us/windows/desktop/WinAuto/uiauto-providerportal)
 
+## UI Automation client side
+* [UI Automation Client Programmer's Guide](https://docs.microsoft.com/en-us/windows/desktop/WinAuto/uiauto-clientportal)
+
 (feel free to add another tricks)
