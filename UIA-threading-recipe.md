@@ -20,19 +20,18 @@ There is an [easy way](http://stackoverflow.com/questions/3246525/why-cant-i-cre
 ```python
 import os
 import time
-import thread
+import six
 from pywinauto.application import Application
-from pywinauto.controls.UIAWrapper import UIAWrapper
+from pywinauto.controls.uiawrapper import UIAWrapper
 from pywinauto import backend
 import pythoncom
 
 def x():
     pythoncom.CoInitialize()
-    app = Application(backend="uia").Start(os.path.join('apps/WPF_samples', u"WpfApplication1.exe"))
+    app = Application(backend="uia").start(os.path.join('apps/WPF_samples', u"WpfApplication1.exe"))
     dlg = app.WPFSampleApplication
     button = UIAWrapper(dlg.Button.element_info)
     print(type(button))
 
-thread.start_new_thread(x, ())
+six.moves._thread.start_new_thread(x, ())
 time.sleep(3)
-``` 
