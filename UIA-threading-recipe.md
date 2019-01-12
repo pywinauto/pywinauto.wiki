@@ -1,4 +1,7 @@
-You may face with `COMError` problem when use "uia" backend in threads.
+**Update**: _since version 0.6.5, the pywinauto default COM client model is changed to MTA (Multi Threaded Appartment) meaning that there is no need for a special COM initialization when running in a separate thread. Additional info: [COM model how to.](https://pywinauto.readthedocs.io/en/latest/HowTo.html#com-model) . The article below is left as a recipe for older versions of pywinauto._
+
+
+You may face `COMError` problem when use "uia" backend in threads.
 
 ```python
 def x():
