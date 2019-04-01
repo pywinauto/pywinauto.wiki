@@ -49,19 +49,19 @@
 13. [lackey](http://stackoverflow.com/questions/tagged/lackey) - 3 (100.0% answered)
 
 ### StackOverflow (number of search results)
-1. [Appium](https://stackoverflow.com/search?tab=newest&q=Appium) - 12 633 (includes mobile related audience)
-2. [AutoHotKey](http://stackoverflow.com/search?tab=newest&q=AutoHotkey) - 8 635
-3. [AutoIt](http://stackoverflow.com/search?tab=newest&q=AutoIt) - 5 954
-4. [sikuli](http://stackoverflow.com/search?tab=newest&q=sikuli) - 2 537
-5. [pyautogui](http://stackoverflow.com/search?tab=newest&q=pyautogui) - 1 344
-6. [pywinauto](http://stackoverflow.com/search?tab=newest&q=pywinauto) - **1 237**
-7. [Appium Desktop](https://stackoverflow.com/search?q=appium-desktop) - 534
-8. [Winium](https://stackoverflow.com/search?tab=newest&q=Winium) - 133
-9. [WinAppDriver](https://stackoverflow.com/search?tab=newest&q=WinAppDriver) - 111
-10. [autopy](http://stackoverflow.com/search?tab=newest&q=autopy) - 109
+1. [Appium](https://stackoverflow.com/search?tab=newest&q=Appium) - 12 874 (includes mobile related audience)
+2. [AutoHotKey](http://stackoverflow.com/search?tab=newest&q=AutoHotkey) - 8 730
+3. [AutoIt](http://stackoverflow.com/search?tab=newest&q=AutoIt) - 5 996
+4. [sikuli](http://stackoverflow.com/search?tab=newest&q=sikuli) - 2 564
+5. [pyautogui](http://stackoverflow.com/search?tab=newest&q=pyautogui) - 1 411
+6. [pywinauto](http://stackoverflow.com/search?tab=newest&q=pywinauto) - **1 268**
+7. [Appium Desktop](https://stackoverflow.com/search?q=appium-desktop) - 575
+8. [Winium](https://stackoverflow.com/search?tab=newest&q=Winium) - 140
+9. [WinAppDriver](https://stackoverflow.com/search?tab=newest&q=WinAppDriver) - 118
+10. [autopy](http://stackoverflow.com/search?tab=newest&q=autopy) - 108
 11. [RAutomation](http://stackoverflow.com/search?tab=newest&q=RAutomation) - 106
-12. [Lackey](http://stackoverflow.com/search?tab=newest&q=lackey) - 73 (many results are irrelevant)
-13. [LDTP](http://stackoverflow.com/search?tab=newest&q=LDTP) - 53
+12. [Lackey](http://stackoverflow.com/search?tab=newest&q=lackey) - 74 (many results are irrelevant)
+13. [LDTP](http://stackoverflow.com/search?tab=newest&q=LDTP) - 51
 14. [FlaUI](https://stackoverflow.com/search?tab=newest&q=FlaUI) - 27
 15. [pyatom](http://stackoverflow.com/search?tab=newest&q=pyatom) - 26
 16. [pyatspi](https://stackoverflow.com/search?q=pyatspi) - 20
@@ -70,8 +70,8 @@
 ### "Is Project Maintained"
 1. [AutoHotkey](https://github.com/Lexikos/AutoHotkey_L/) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/Lexikos/AutoHotkey_L.svg)](http://isitmaintained.com/project/Lexikos/AutoHotkey_L "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/Lexikos/AutoHotkey_L.svg)](http://isitmaintained.com/project/Lexikos/AutoHotkey_L "Percentage of issues still open") (forum as a bug tracker)
 2. [pyautogui](https://github.com/asweigart/pyautogui) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/asweigart/pyautogui.svg)](http://isitmaintained.com/project/asweigart/pyautogui "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/asweigart/pyautogui.svg)](http://isitmaintained.com/project/asweigart/pyautogui "Percentage of issues still open")
-3. [sikuli](https://github.com/sikuli/sikuli) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/sikuli/sikuli.svg)](http://isitmaintained.com/project/sikuli/sikuli "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/sikuli/sikuli.svg)](http://isitmaintained.com/project/sikuli/sikuli "Percentage of issues still open")
-4. [Appium Desktop](https://github.com/appium/appium-desktop) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/appium/appium-desktop.svg)](http://isitmaintained.com/project/appium/appium-desktop "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/appium/appium-desktop.svg)](http://isitmaintained.com/project/appium/appium-desktop "Percentage of issues still open")
+3. [Appium Desktop](https://github.com/appium/appium-desktop) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/appium/appium-desktop.svg)](http://isitmaintained.com/project/appium/appium-desktop "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/appium/appium-desktop.svg)](http://isitmaintained.com/project/appium/appium-desktop "Percentage of issues still open")
+4. [sikuli](https://github.com/sikuli/sikuli) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/sikuli/sikuli.svg)](http://isitmaintained.com/project/sikuli/sikuli "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/sikuli/sikuli.svg)](http://isitmaintained.com/project/sikuli/sikuli "Percentage of issues still open")
 5. [pywinauto](https://github.com/pywinauto/pywinauto) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/pywinauto/pywinauto.svg)](http://isitmaintained.com/project/pywinauto/pywinauto "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/pywinauto/pywinauto.svg)](http://isitmaintained.com/project/pywinauto/pywinauto "Percentage of issues still open")
 6. [WinAppDriver (C#)](https://github.com/Microsoft/WinAppDriver) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/Microsoft/WinAppDriver.svg)](http://isitmaintained.com/project/Microsoft/WinAppDriver "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/Microsoft/WinAppDriver.svg)](http://isitmaintained.com/project/Microsoft/WinAppDriver "Percentage of issues still open")
 7. [TestStack.White (C#)](https://github.com/TestStack/White) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/TestStack/White.svg)](http://isitmaintained.com/project/TestStack/White "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/TestStack/White.svg)](http://isitmaintained.com/project/TestStack/White "Percentage of issues still open")
