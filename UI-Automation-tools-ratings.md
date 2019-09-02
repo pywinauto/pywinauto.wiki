@@ -1,36 +1,36 @@
-(2019, August, 01)
+(2019, September, 02)
 
 ### GitHub (number of stars)
-1. [pyautogui](https://github.com/asweigart/pyautogui) - 2 939 (+107)
-2. [AutoHotkey (C++)](https://github.com/Lexikos/AutoHotkey_L/) - 2 901 (+76)
-3. [Appium Desktop](https://github.com/appium/appium-desktop) - 1 998 (+113)
-4. [pywinauto](https://github.com/pywinauto/pywinauto) - **1 627** (+60)
-5. [sikuli](https://github.com/sikuli/sikuli) - 1 578 (+2)   &nbsp; &nbsp; &nbsp; ([SikuliX2](https://github.com/RaiMan/SikuliX2) - 602)
-6. [WinAppDriver (C#) for Appium](https://github.com/Microsoft/WinAppDriver) - 1 223 (+50)
-7. [TestStack.White (C#)](https://github.com/TestStack/White) - 960 (+7)
-8. [autopy-legacy](https://github.com/autopilot-rs/autopy-legacy) - 853 ([autopy](https://github.com/autopilot-rs/autopy) (Rust+Python) - 323 (+12))
-9. [Python-UIAutomation-for-Windows](https://github.com/yinkaisheng/Python-UIAutomation-for-Windows) - 485 (+40)
-10. [lackey](https://github.com/glitchassassin/lackey) - 428 (+8) (pure Python replacement for Sikuli)
-11. [FlaUI](https://github.com/Roemer/FlaUI) - 410 (+16)
-12. [Winium.Desktop (C#)](https://github.com/2gis/Winium.Desktop) - 268 (+3)
-13. [pyatom](https://github.com/pyatom/pyatom) - 213
-14. [pyautoit](https://github.com/jacexh/pyautoit) - 126
-15. [appium-for-mac](https://github.com/appium/appium-for-mac) - 113
+1. [pyautogui](https://github.com/asweigart/pyautogui) - 3 022 (+83)
+2. [AutoHotkey (C++)](https://github.com/Lexikos/AutoHotkey_L/) - 2 963 (+62)
+3. [Appium Desktop](https://github.com/appium/appium-desktop) - 2 073 (+75)
+4. [pywinauto](https://github.com/pywinauto/pywinauto) - **1 759** (+132)
+5. [sikuli](https://github.com/sikuli/sikuli) - 1 584 (+6)   &nbsp; &nbsp; &nbsp; ([SikuliX2](https://github.com/RaiMan/SikuliX2) - 603)
+6. [WinAppDriver (C#) for Appium](https://github.com/Microsoft/WinAppDriver) - 1 278 (+55)
+7. [TestStack.White (C#)](https://github.com/TestStack/White) - 968 (+8)
+8. [autopy-legacy](https://github.com/autopilot-rs/autopy-legacy) - 853 ([autopy](https://github.com/autopilot-rs/autopy) (Rust+Python) - 342 (+19))
+9. [Python-UIAutomation-for-Windows](https://github.com/yinkaisheng/Python-UIAutomation-for-Windows) - 508 (+23)
+10. [lackey](https://github.com/glitchassassin/lackey) - 435 (+7) (pure Python replacement for Sikuli)
+11. [FlaUI](https://github.com/Roemer/FlaUI) - 422 (+12)
+12. [Winium.Desktop (C#)](https://github.com/2gis/Winium.Desktop) - 274 (+6)
+13. [pyatom](https://github.com/pyatom/pyatom) - 217
+14. [pyautoit](https://github.com/jacexh/pyautoit) - 127
+15. [appium-for-mac](https://github.com/appium/appium-for-mac) - 122
 16. [RAutomation (Ruby)](https://github.com/jarmo/RAutomation) - 95
-17. [fMBT](https://github.com/intel/fMBT) - 88
-18. [LDTP cobra](https://github.com/ldtp/cobra) - 88
+17. [fMBT](https://github.com/intel/fMBT) - 89
+18. [LDTP cobra](https://github.com/ldtp/cobra) - 89
 19. [LDTP v2](https://github.com/ldtp/ldtp2) - 66
-20. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 56
+20. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 55
 21. [Java wrapper for UIAutomation](https://github.com/mmarquee/ui-automation) - 52
-22. [DelphiUIAutomation](https://github.com/jhc-systems/DelphiUIAutomation) - 50
-23. [Open HMI Tester (C++)](https://github.com/pedromateo/openhmitester) - 45
-24. [AXUI](https://github.com/xcgspring/AXUI) - 40
-25. [au3_uiautomation](https://github.com/jvanegmond/au3_uiautomation) (for AutoIt) - 34
+22. [DelphiUIAutomation](https://github.com/jhc-systems/DelphiUIAutomation) - 51
+23. [Open HMI Tester (C++)](https://github.com/pedromateo/openhmitester) - 46
+24. [AXUI](https://github.com/xcgspring/AXUI) - 41
+25. [au3_uiautomation](https://github.com/jvanegmond/au3_uiautomation) (for AutoIt) - 36
 26. [PyUIA](https://github.com/imsardine/pyuia) - 24
 27. [UISoup](https://github.com/F1ashhimself/UISoup) - 18
 28. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 15
 29. [pyatspi2](https://github.com/GNOME/pyatspi2) - 7
-30. [winguiauto](https://github.com/arkottke/winguiauto) - 5
+30. [winguiauto](https://github.com/arkottke/winguiauto) - 6
 31. [uimap](https://github.com/renorzr/uimap) - 2
 
 ### StackOverflow (number of tagged questions)
