@@ -36,31 +36,31 @@ This rating is maintained every month. The number in round brackets is a change 
 31. [uimap](https://github.com/renorzr/uimap) - 2
 
 ### StackOverflow (number of tagged questions)
-1. [Appium](https://stackoverflow.com/questions/tagged/Appium) - 5621 (41.8% answered) (includes mobile related audience)
-2. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 3280 (72.2% answered)
-3. [AutoIt](http://stackoverflow.com/questions/tagged/autoit) - 1692 (65.7% answered)
-4. [sikuli](http://stackoverflow.com/questions/tagged/sikuli) - 777 (54.2% answered)
-5. [pywinauto](http://stackoverflow.com/questions/tagged/pywinauto) - **558** (57.7% answered)
-6. [pyautogui](http://stackoverflow.com/questions/tagged/pyautogui) - 526 (41.1% answered)
-7. [White](http://stackoverflow.com/questions/tagged/white) - 237 (59.1% answered)
-8. [Appium Desktop](https://stackoverflow.com/questions/tagged/appium-desktop) - 106 (25.5% answered)
-9. [WinAppDriver](https://stackoverflow.com/questions/tagged/WinAppDriver) - 91 (34.1% answered)
+1. [Appium](https://stackoverflow.com/questions/tagged/Appium) - 5717 (41.8% answered) (includes mobile related audience)
+2. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 3304 (72.1% answered)
+3. [AutoIt](http://stackoverflow.com/questions/tagged/autoit) - 1698 (65.5% answered)
+4. [sikuli](http://stackoverflow.com/questions/tagged/sikuli) - 782 (54.5% answered)
+5. [pywinauto](http://stackoverflow.com/questions/tagged/pywinauto) - **580** (58.3% answered)
+6. [pyautogui](http://stackoverflow.com/questions/tagged/pyautogui) - 538 (41.8% answered)
+7. [White](http://stackoverflow.com/questions/tagged/white) - 237 (59.5% answered)
+8. [Appium Desktop](https://stackoverflow.com/questions/tagged/appium-desktop) - 114 (25.4% answered)
+9. [WinAppDriver](https://stackoverflow.com/questions/tagged/WinAppDriver) - 99 (34.3% answered)
 10. [RAutomation](http://stackoverflow.com/questions/tagged/RAutomation) - 20 (75.0% answered)
-11. [autopy](http://stackoverflow.com/questions/tagged/autopy) - 19 (57.9% answered)
+11. [autopy](http://stackoverflow.com/questions/tagged/autopy) - 20 (55.0% answered)
 12. [pyatom](http://stackoverflow.com/questions/tagged/pyatom) - 7 (42.9% answered)
 13. [lackey](http://stackoverflow.com/questions/tagged/lackey) - 3 (100.0% answered)
 
 ### StackOverflow (number of search results)
-1. [Appium](https://stackoverflow.com/search?tab=newest&q=Appium) - 14 297 (includes mobile related audience)
-2. [AutoHotKey](http://stackoverflow.com/search?tab=newest&q=AutoHotkey) - 9 207
-3. [AutoIt](http://stackoverflow.com/search?tab=newest&q=AutoIt) - 6 090
-4. [sikuli](http://stackoverflow.com/search?tab=newest&q=sikuli) - 2 570
-5. [pyautogui](http://stackoverflow.com/search?tab=newest&q=pyautogui) - 1 799
-6. [pywinauto](http://stackoverflow.com/search?tab=newest&q=pywinauto) - **1 392**
-7. [Appium Desktop](https://stackoverflow.com/search?q=appium-desktop) - 708
-8. [WinAppDriver](https://stackoverflow.com/search?tab=newest&q=WinAppDriver) - 233
-9. [Winium](https://stackoverflow.com/search?tab=newest&q=Winium) - 164
-10. [autopy](http://stackoverflow.com/search?tab=newest&q=autopy) - 113
+1. [Appium](https://stackoverflow.com/search?tab=newest&q=Appium) - 14 551 (includes mobile related audience)
+2. [AutoHotKey](http://stackoverflow.com/search?tab=newest&q=AutoHotkey) - 9 267
+3. [AutoIt](http://stackoverflow.com/search?tab=newest&q=AutoIt) - 6 109
+4. [sikuli](http://stackoverflow.com/search?tab=newest&q=sikuli) - 2 591
+5. [pyautogui](http://stackoverflow.com/search?tab=newest&q=pyautogui) - 1 845
+6. [pywinauto](http://stackoverflow.com/search?tab=newest&q=pywinauto) - **1 434**
+7. [Appium Desktop](https://stackoverflow.com/search?q=appium-desktop) - 738
+8. [WinAppDriver](https://stackoverflow.com/search?tab=newest&q=WinAppDriver) - 254
+9. [Winium](https://stackoverflow.com/search?tab=newest&q=Winium) - 168
+10. [autopy](http://stackoverflow.com/search?tab=newest&q=autopy) - 114
 11. [RAutomation](http://stackoverflow.com/search?tab=newest&q=RAutomation) - 106
 12. [Lackey](http://stackoverflow.com/search?tab=newest&q=lackey) - 76 (many results are irrelevant)
 13. [LDTP](http://stackoverflow.com/search?tab=newest&q=LDTP) - 48
