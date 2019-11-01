@@ -1,32 +1,32 @@
 This rating is maintained every month. The number in round brackets is a change of last month (for top positions only). If total number of stars is equal, number of forks matters then.
 
-(2019, October, 01)
+(2019, November, 01)
 
 ### GitHub (number of stars)
-1. [pyautogui](https://github.com/asweigart/pyautogui) - 3 097 (+75)
-2. [AutoHotkey (C++)](https://github.com/Lexikos/AutoHotkey_L/) - 3 048 (+85)
-3. [Appium Desktop](https://github.com/appium/appium-desktop) - 2 167 (+94)
-4. [pywinauto](https://github.com/pywinauto/pywinauto) - **1 814** (+55)
-5. [sikuli](https://github.com/sikuli/sikuli) - 1 588 (+4)   &nbsp; &nbsp; &nbsp; ([SikuliX2](https://github.com/RaiMan/SikuliX2) - 605)
-6. [WinAppDriver (C#) for Appium](https://github.com/Microsoft/WinAppDriver) - 1 341 (+63)
-7. [TestStack.White (C#)](https://github.com/TestStack/White) - 977 (+9)
-8. [autopy-legacy](https://github.com/autopilot-rs/autopy-legacy) - 853 ([autopy](https://github.com/autopilot-rs/autopy) (Rust+Python) - 353 (+11))
-9. [Python-UIAutomation-for-Windows](https://github.com/yinkaisheng/Python-UIAutomation-for-Windows) - 536 (+28)
-10. [lackey](https://github.com/glitchassassin/lackey) - 438 (+3) (pure Python replacement for Sikuli)
-11. [FlaUI](https://github.com/Roemer/FlaUI) - 432 (+10)
-12. [Winium.Desktop (C#)](https://github.com/2gis/Winium.Desktop) - 275 (+1)
-13. [pyatom](https://github.com/pyatom/pyatom) - 220
-14. [pyautoit](https://github.com/jacexh/pyautoit) - 130
-15. [appium-for-mac](https://github.com/appium/appium-for-mac) - 124
+1. [pyautogui](https://github.com/asweigart/pyautogui) - 3 163 (+66)
+2. [AutoHotkey (C++)](https://github.com/Lexikos/AutoHotkey_L/) - 3 109 (+61)
+3. [Appium Desktop](https://github.com/appium/appium-desktop) - 2 264 (+97)
+4. [pywinauto](https://github.com/pywinauto/pywinauto) - **1 871** (+57)
+5. [sikuli](https://github.com/sikuli/sikuli) - 1 590 (+2)   &nbsp; &nbsp; &nbsp; ([SikuliX2](https://github.com/RaiMan/SikuliX2) - 606)
+6. [WinAppDriver (C#) for Appium](https://github.com/Microsoft/WinAppDriver) - 1 383 (+42)
+7. [TestStack.White (C#)](https://github.com/TestStack/White) - 985 (+8)
+8. [autopy-legacy](https://github.com/autopilot-rs/autopy-legacy) - 851 ([autopy](https://github.com/autopilot-rs/autopy) (Rust+Python) - 364 (+11))
+9. [Python-UIAutomation-for-Windows](https://github.com/yinkaisheng/Python-UIAutomation-for-Windows) - 561 (+25)
+10. [FlaUI](https://github.com/Roemer/FlaUI) - 452 (+20)
+11. [lackey](https://github.com/glitchassassin/lackey) - 441 (+3) (pure Python replacement for Sikuli)
+12. [Winium.Desktop (C#)](https://github.com/2gis/Winium.Desktop) - 279 (+4)
+13. [pyatom](https://github.com/pyatom/pyatom) - 222
+14. [pyautoit](https://github.com/jacexh/pyautoit) - 132
+15. [appium-for-mac](https://github.com/appium/appium-for-mac) - 128
 16. [RAutomation (Ruby)](https://github.com/jarmo/RAutomation) - 95
-17. [LDTP cobra](https://github.com/ldtp/cobra) - 90
-18. [fMBT](https://github.com/intel/fMBT) - 89
-19. [LDTP v2](https://github.com/ldtp/ldtp2) - 67
-20. [DelphiUIAutomation](https://github.com/jhc-systems/DelphiUIAutomation) - 54
-21. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 54
-22. [Java wrapper for UIAutomation](https://github.com/mmarquee/ui-automation) - 53
+17. [fMBT](https://github.com/intel/fMBT) - 90
+18. [LDTP cobra](https://github.com/ldtp/cobra) - 90
+19. [LDTP v2](https://github.com/ldtp/ldtp2) - 68
+20. [DelphiUIAutomation](https://github.com/jhc-systems/DelphiUIAutomation) - 56
+21. [Java wrapper for UIAutomation](https://github.com/mmarquee/ui-automation) - 54
+22. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 54
 23. [Open HMI Tester (C++)](https://github.com/pedromateo/openhmitester) - 46
-24. [AXUI](https://github.com/xcgspring/AXUI) - 41
+24. [AXUI](https://github.com/xcgspring/AXUI) - 42
 25. [au3_uiautomation](https://github.com/jvanegmond/au3_uiautomation) (for AutoIt) - 36
 26. [PyUIA](https://github.com/imsardine/pyuia) - 24
 27. [UISoup](https://github.com/F1ashhimself/UISoup) - 18
@@ -79,12 +79,12 @@ This rating is maintained every month. The number in round brackets is a change 
 7. [TestStack.White (C#)](https://github.com/TestStack/White) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/TestStack/White.svg)](http://isitmaintained.com/project/TestStack/White "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/TestStack/White.svg)](http://isitmaintained.com/project/TestStack/White "Percentage of issues still open")
 8. [autopy](https://github.com/msanders/autopy/) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/msanders/autopy.svg)](http://isitmaintained.com/project/msanders/autopy "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/msanders/autopy.svg)](http://isitmaintained.com/project/msanders/autopy "Percentage of issues still open")
 9. [Python-UIAutomation-for-Windows](https://github.com/yinkaisheng/Python-UIAutomation-for-Windows) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/yinkaisheng/Python-UIAutomation-for-Windows.svg)](http://isitmaintained.com/project/yinkaisheng/Python-UIAutomation-for-Windows "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/yinkaisheng/Python-UIAutomation-for-Windows.svg)](http://isitmaintained.com/project/yinkaisheng/Python-UIAutomation-for-Windows "Percentage of issues still open")
-10. [lackey](https://github.com/glitchassassin/lackey) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/glitchassassin/lackey.svg)](http://isitmaintained.com/project/glitchassassin/lackey "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/glitchassassin/lackey.svg)](http://isitmaintained.com/project/glitchassassin/lackey "Percentage of issues still open")
-11. [FlaUI](https://github.com/Roemer/FlaUI) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/Roemer/FlaUI.svg)](http://isitmaintained.com/project/Roemer/FlaUI "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/Roemer/FlaUI.svg)](http://isitmaintained.com/project/Roemer/FlaUI "Percentage of issues still open")
+10. [FlaUI](https://github.com/Roemer/FlaUI) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/Roemer/FlaUI.svg)](http://isitmaintained.com/project/Roemer/FlaUI "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/Roemer/FlaUI.svg)](http://isitmaintained.com/project/Roemer/FlaUI "Percentage of issues still open")
+11. [lackey](https://github.com/glitchassassin/lackey) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/glitchassassin/lackey.svg)](http://isitmaintained.com/project/glitchassassin/lackey "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/glitchassassin/lackey.svg)](http://isitmaintained.com/project/glitchassassin/lackey "Percentage of issues still open")
 12. [Winium.Desktop (C#)](https://github.com/2gis/Winium.Desktop) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/2gis/Winium.Desktop.svg)](http://isitmaintained.com/project/2gis/Winium.Desktop "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/2gis/Winium.Desktop.svg)](http://isitmaintained.com/project/2gis/Winium.Desktop "Percentage of issues still open")
 13. [pyatom](https://github.com/pyatom/pyatom) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/pyatom/pyatom.svg)](http://isitmaintained.com/project/pyatom/pyatom "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/pyatom/pyatom.svg)](http://isitmaintained.com/project/pyatom/pyatom "Percentage of issues still open")
 14. [pyautoit](https://github.com/jacexh/pyautoit) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/jacexh/pyautoit.svg)](http://isitmaintained.com/project/jacexh/pyautoit "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/jacexh/pyautoit.svg)](http://isitmaintained.com/project/jacexh/pyautoit "Percentage of issues still open")
 15. [appium-for-mac](https://github.com/appium/appium-for-mac) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/appium/appium-for-mac.svg)](http://isitmaintained.com/project/appium/appium-for-mac "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/appium/appium-for-mac.svg)](http://isitmaintained.com/project/appium/appium-for-mac "Percentage of issues still open")
 16. [RAutomation (Ruby)](https://github.com/jarmo/RAutomation) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/jarmo/RAutomation.svg)](http://isitmaintained.com/project/jarmo/RAutomation "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/jarmo/RAutomation.svg)](http://isitmaintained.com/project/jarmo/RAutomation "Percentage of issues still open")
-17. [LDTP cobra](https://github.com/ldtp/cobra) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/ldtp/cobra.svg)](http://isitmaintained.com/project/ldtp/cobra "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/ldtp/cobra.svg)](http://isitmaintained.com/project/ldtp/cobra "Percentage of issues still open")
-18. [fMBT](https://github.com/intel/fMBT) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/intel/fMBT.svg)](http://isitmaintained.com/project/intel/fMBT "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/intel/fMBT.svg)](http://isitmaintained.com/project/intel/fMBT "Percentage of issues still open")
+17. [fMBT](https://github.com/intel/fMBT) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/intel/fMBT.svg)](http://isitmaintained.com/project/intel/fMBT "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/intel/fMBT.svg)](http://isitmaintained.com/project/intel/fMBT "Percentage of issues still open")
+18. [LDTP cobra](https://github.com/ldtp/cobra) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/ldtp/cobra.svg)](http://isitmaintained.com/project/ldtp/cobra "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/ldtp/cobra.svg)](http://isitmaintained.com/project/ldtp/cobra "Percentage of issues still open")
