@@ -23,18 +23,19 @@ This rating is maintained every month. The number in round brackets is a change 
 18. [RAutomation (Ruby)](https://github.com/jarmo/RAutomation) - 95
 19. [LDTP cobra](https://github.com/ldtp/cobra) - 93
 20. [LDTP v2](https://github.com/ldtp/ldtp2) - 75
-21. [Java wrapper for UIAutomation](https://github.com/mmarquee/ui-automation) - 69
-22. [DelphiUIAutomation](https://github.com/jhc-systems/DelphiUIAutomation) - 67
-23. [Open HMI Tester (C++)](https://github.com/pedromateo/openhmitester) - 55
-24. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 53
-25. [AXUI](https://github.com/xcgspring/AXUI) - 48
-26. [au3_uiautomation](https://github.com/jvanegmond/au3_uiautomation) (for AutoIt) - 38
-27. [PyUIA](https://github.com/imsardine/pyuia) - 25
-28. [UISoup](https://github.com/F1ashhimself/UISoup) - 20
-29. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 15
-30. [pyatspi2](https://github.com/GNOME/pyatspi2) - 9
-31. [winguiauto](https://github.com/arkottke/winguiauto) - 7
-32. [uimap](https://github.com/renorzr/uimap) - 2
+21. [Guibot](https://github.com/intra2net/guibot) - 75
+22. [Java wrapper for UIAutomation](https://github.com/mmarquee/ui-automation) - 69
+23. [DelphiUIAutomation](https://github.com/jhc-systems/DelphiUIAutomation) - 67
+24. [Open HMI Tester (C++)](https://github.com/pedromateo/openhmitester) - 55
+25. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 53
+26. [AXUI](https://github.com/xcgspring/AXUI) - 48
+27. [au3_uiautomation](https://github.com/jvanegmond/au3_uiautomation) (for AutoIt) - 38
+28. [PyUIA](https://github.com/imsardine/pyuia) - 25
+29. [UISoup](https://github.com/F1ashhimself/UISoup) - 20
+30. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 15
+31. [pyatspi2](https://github.com/GNOME/pyatspi2) - 9
+32. [winguiauto](https://github.com/arkottke/winguiauto) - 7
+33. [uimap](https://github.com/renorzr/uimap) - 2
 
 ### StackOverflow (number of tagged questions)
 1. [Appium](https://stackoverflow.com/questions/tagged/Appium) - 6564 (41.4% answered) (includes mobile related audience)
@@ -92,3 +93,4 @@ This rating is maintained every month. The number in round brackets is a change 
 17. [fMBT](https://github.com/intel/fMBT) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/intel/fMBT.svg)](http://isitmaintained.com/project/intel/fMBT "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/intel/fMBT.svg)](http://isitmaintained.com/project/intel/fMBT "Percentage of issues still open")
 18. [RAutomation (Ruby)](https://github.com/jarmo/RAutomation) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/jarmo/RAutomation.svg)](http://isitmaintained.com/project/jarmo/RAutomation "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/jarmo/RAutomation.svg)](http://isitmaintained.com/project/jarmo/RAutomation "Percentage of issues still open")
 19. [LDTP cobra](https://github.com/ldtp/cobra) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/ldtp/cobra.svg)](http://isitmaintained.com/project/ldtp/cobra "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/ldtp/cobra.svg)](http://isitmaintained.com/project/ldtp/cobra "Percentage of issues still open")
+20. [guibot](https://github.com/intra2net/guibot/) - [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/intra2net/guibot.svg)](https://isitmaintained.com/project/intra2net/guibot "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/intra2net/guibot.svg)](https://isitmaintained.com/project/intra2net/guibot "Percentage of issues still open")
