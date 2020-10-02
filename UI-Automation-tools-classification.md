@@ -21,3 +21,4 @@ Three main techniques can be used for GUI automation.
 | pyatom    | Yes (OS X)          | No                    | **Yes** (OS X)| Yes                  |
 | pyautoit  | Yes (Win)           | No                    | Win32API only | **No**               |
 | lackey    | Yes (Win)           | **Yes**               | No            | **No**               |
+| Guibot    | Yes (Any)           | **Yes**               | No            | **No**               |
