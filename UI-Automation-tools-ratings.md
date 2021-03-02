@@ -11,7 +11,7 @@ This rating is maintained every month. The number in round brackets is a change 
 6. [WinAppDriver (C#) for Appium](https://github.com/Microsoft/WinAppDriver) - 2 164 (+95)
 7. [sikuli](https://github.com/sikuli/sikuli) - 1 617 (+3)   &nbsp; &nbsp; &nbsp; ([SikuliNG](https://github.com/RaiMan/SikuliNG) - 606)
 8. [TestStack.White (C#)](https://github.com/TestStack/White) - 996 (-1)
-9. [Python-UIAutomation-for-Windows](https://github.com/yinkaisheng/Python-UIAutomation-for-Windows) - 945 883 (+62)
+9. [Python-UIAutomation-for-Windows](https://github.com/yinkaisheng/Python-UIAutomation-for-Windows) - 945 (+62)
 10. [FlaUI](https://github.com/Roemer/FlaUI) - 874 (+41)
 11. [autopy-legacy](https://github.com/autopilot-rs/autopy-legacy) - 846 (-1) ([autopy](https://github.com/autopilot-rs/autopy) (Rust+Python) - 520 (+7))
 12. [lackey](https://github.com/glitchassassin/lackey) - 502 (+10) (pure Python replacement for Sikuli)
