@@ -1,76 +1,76 @@
 This rating is maintained every month. The number in round brackets is a change of last month (for top positions only). If total number of stars is equal, number of forks matters then.
 
-(2022, March, 02)
+(2022, April, 01)
 
 ### GitHub (number of stars)
-1. [RobotJS](https://github.com/octalmage/robotjs) - 10 880 (+52)
-2. [pyautogui](https://github.com/asweigart/pyautogui) - 6 299 (+109)
-3. [AutoHotkey (C++)](https://github.com/Lexikos/AutoHotkey_L/) - 5 282 (+76)
-4. [Appium Desktop](https://github.com/appium/appium-desktop) - 3 955 (+30)
-5. [pywinauto](https://github.com/pywinauto/pywinauto) - **3 300** (+31)
-6. [WinAppDriver (C#) for Appium](https://github.com/Microsoft/WinAppDriver) - 2 660 (+20)
-7. [sikuli](https://github.com/sikuli/sikuli) - 1 640 (-1)   &nbsp; &nbsp; &nbsp; ([SikuliX1](https://github.com/RaiMan/SikuliX1) - 1 416 (+124))
-8. [Python-UIAutomation-for-Windows](https://github.com/yinkaisheng/Python-UIAutomation-for-Windows) - 1 295 (+34)
-9. [FlaUI](https://github.com/Roemer/FlaUI) - 1 193 (+24)
-10. [TestStack.White (C#)](https://github.com/TestStack/White) - 1 016 (+2)
-11. [autopy-legacy](https://github.com/autopilot-rs/autopy-legacy) - 847 (+0) ([autopy](https://github.com/autopilot-rs/autopy) (Rust+Python) - 623 (+9))
-12. [lackey](https://github.com/glitchassassin/lackey) - 548 (+2) (pure Python replacement for Sikuli)
-13. [Winium.Desktop (C#)](https://github.com/2gis/Winium.Desktop) - 356 (+1)
-14. [pyatom](https://github.com/pyatom/pyatom) - 307 (+3)
-15. [pyautoit](https://github.com/jacexh/pyautoit) - 204 (+1)
-16. [appium-for-mac](https://github.com/appium/appium-for-mac) - 179 (+1)
-17. [fMBT](https://github.com/intel/fMBT) - 117 (+1)
-18. [Guibot](https://github.com/intra2net/guibot) - 114 (+5)
-19. [LDTP cobra](https://github.com/ldtp/cobra) - 102 (+0)
+1. [RobotJS](https://github.com/octalmage/robotjs) - 10 938 (+58)
+2. [pyautogui](https://github.com/asweigart/pyautogui) - 6 411 (+112)
+3. [AutoHotkey (C++)](https://github.com/Lexikos/AutoHotkey_L/) - 5 357 (+75)
+4. [Appium Desktop](https://github.com/appium/appium-desktop) - 4 004 (+49)
+5. [pywinauto](https://github.com/pywinauto/pywinauto) - **3 358** (+58)
+6. [WinAppDriver (C#) for Appium](https://github.com/Microsoft/WinAppDriver) - 2 692 (+32)
+7. [sikuli](https://github.com/sikuli/sikuli) - 1 643 (+3)   &nbsp; &nbsp; &nbsp; ([SikuliX1](https://github.com/RaiMan/SikuliX1) - 1 684 (+268))
+8. [Python-UIAutomation-for-Windows](https://github.com/yinkaisheng/Python-UIAutomation-for-Windows) - 1 314 (+19)
+9. [FlaUI](https://github.com/Roemer/FlaUI) - 1 223 (+30)
+10. [TestStack.White (C#)](https://github.com/TestStack/White) - 1 013 (-3)
+11. [autopy-legacy](https://github.com/autopilot-rs/autopy-legacy) - 848 (+1) ([autopy](https://github.com/autopilot-rs/autopy) (Rust+Python) - 629 (+6))
+12. [lackey](https://github.com/glitchassassin/lackey) - 553 (+5) (pure Python replacement for Sikuli)
+13. [Winium.Desktop (C#)](https://github.com/2gis/Winium.Desktop) - 355 (-1)
+14. [pyatom](https://github.com/pyatom/pyatom) - 313 (+6)
+15. [pyautoit](https://github.com/jacexh/pyautoit) - 206 (+2)
+16. [appium-for-mac](https://github.com/appium/appium-for-mac) - 181 (+2)
+17. [fMBT](https://github.com/intel/fMBT) - 118 (+1)
+18. [Guibot](https://github.com/intra2net/guibot) - 115 (+1)
+19. [LDTP cobra](https://github.com/ldtp/cobra) - 103 (+1)
 20. [RAutomation (Ruby)](https://github.com/jarmo/RAutomation) - 96
-21. [LDTP v2](https://github.com/ldtp/ldtp2) - 89
+21. [LDTP v2](https://github.com/ldtp/ldtp2) - 91
 22. [Java wrapper for UIAutomation](https://github.com/mmarquee/ui-automation) - 86
 23. [DelphiUIAutomation](https://github.com/jhc-systems/DelphiUIAutomation) - 77
-24. [Open HMI Tester (C++)](https://github.com/pedromateo/openhmitester) - 61
+24. [Open HMI Tester (C++)](https://github.com/pedromateo/openhmitester) - 63
 25. [AXUI](https://github.com/xcgspring/AXUI) - 60
 26. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 53
-27. [au3_uiautomation](https://github.com/jvanegmond/au3_uiautomation) (for AutoIt) - 45
+27. [au3_uiautomation](https://github.com/jvanegmond/au3_uiautomation) (for AutoIt) - 44
 28. [PyUIA](https://github.com/imsardine/pyuia) - 26
 29. [UISoup](https://github.com/F1ashhimself/UISoup) - 22
-30. [winguiauto](https://github.com/arkottke/winguiauto) - 19
-31. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 16
+30. [winguiauto](https://github.com/arkottke/winguiauto) - 20
+31. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 15
 32. [pyatspi2](https://github.com/GNOME/pyatspi2) - 13
 33. [uimap](https://github.com/renorzr/uimap) - 2
 
 ### StackOverflow (number of tagged questions)
-1. [Appium](https://stackoverflow.com/questions/tagged/Appium) - 7223 (42.0% answered) (includes mobile related audience)
-2. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 4216 (71.1% answered)
-3. [AutoIt](http://stackoverflow.com/questions/tagged/autoit) - 1730 (66.6% answered)
-4. [pyautogui](http://stackoverflow.com/questions/tagged/pyautogui) - 1406 (46.8% answered)
-5. [pywinauto](http://stackoverflow.com/questions/tagged/pywinauto) - **841** (55.9% answered)
-6. [sikuli](http://stackoverflow.com/questions/tagged/sikuli) - 840 (55.0% answered)
-7. [White](http://stackoverflow.com/questions/tagged/white) - 239 (59.8% answered)
-8. [WinAppDriver](https://stackoverflow.com/questions/tagged/WinAppDriver) - 235 (35.9% answered)
-9. [Appium Desktop](https://stackoverflow.com/questions/tagged/appium-desktop) - 214 (29.9% answered)
-10. [autopy](http://stackoverflow.com/questions/tagged/autopy) - 42 (52.4% answered)
-11. [FlaUI](https://stackoverflow.com/questions/tagged/flaui) - 34 (44.1% answered)
-12. [RobotJS](https://stackoverflow.com/questions/tagged/robotjs) - 33 (33.3% answered)
+1. [Appium](https://stackoverflow.com/questions/tagged/Appium) - 7250 (42.1% answered) (includes mobile related audience)
+2. [AutoHotkey](http://stackoverflow.com/questions/tagged/autohotkey) - 4240 (70.9% answered)
+3. [AutoIt](http://stackoverflow.com/questions/tagged/autoit) - 1718 (66.9% answered)
+4. [pyautogui](http://stackoverflow.com/questions/tagged/pyautogui) - 1438 (47.0% answered)
+5. [pywinauto](http://stackoverflow.com/questions/tagged/pywinauto) - **856** (55.7% answered)
+6. [sikuli](http://stackoverflow.com/questions/tagged/sikuli) - 841 (55.5% answered)
+7. [White](http://stackoverflow.com/questions/tagged/white) - 239 (60.3% answered)
+8. [WinAppDriver](https://stackoverflow.com/questions/tagged/WinAppDriver) - 233 (36.6% answered)
+9. [Appium Desktop](https://stackoverflow.com/questions/tagged/appium-desktop) - 216 (30.1% answered)
+10. [autopy](http://stackoverflow.com/questions/tagged/autopy) - 45 (48.9% answered)
+11. [FlaUI](https://stackoverflow.com/questions/tagged/flaui) - 35 (42.9% answered)
+12. [RobotJS](https://stackoverflow.com/questions/tagged/robotjs) - 35 (34.3% answered)
 13. [RAutomation](http://stackoverflow.com/questions/tagged/RAutomation) - 20 (75.0% answered)
 14. [pyatom](http://stackoverflow.com/questions/tagged/pyatom) - 7 (42.9% answered)
 15. [lackey](http://stackoverflow.com/questions/tagged/lackey) - 3 (100.0% answered)
 
 ### StackOverflow (number of search results)
-1. [Appium](https://stackoverflow.com/search?tab=newest&q=Appium) - 18 398 (includes mobile related audience)
-2. [AutoHotKey](http://stackoverflow.com/search?tab=newest&q=AutoHotkey) - 11 498
-3. [AutoIt](http://stackoverflow.com/search?tab=newest&q=AutoIt) - 6 440
-4. [pyautogui](http://stackoverflow.com/search?tab=newest&q=pyautogui) - 5 011
-5. [sikuli](http://stackoverflow.com/search?tab=newest&q=sikuli) - 2 815
-6. [pywinauto](http://stackoverflow.com/search?tab=newest&q=pywinauto) - **2 048**
-7. [Appium Desktop](https://stackoverflow.com/search?tab=newest&q=appium-desktop) - 1 111
-8. [WinAppDriver](https://stackoverflow.com/search?tab=newest&q=WinAppDriver) - 565
-9. [Winium](https://stackoverflow.com/search?tab=newest&q=Winium) - 206
-10. [RobotJS](https://stackoverflow.com/search?tab=newest&q=RobotJS) - 182
-11. [autopy](http://stackoverflow.com/search?tab=newest&q=autopy) - 178
-12. [FlaUI](https://stackoverflow.com/search?tab=newest&q=FlaUI) - 108
+1. [Appium](https://stackoverflow.com/search?tab=newest&q=Appium) - 18 504 (includes mobile related audience)
+2. [AutoHotKey](http://stackoverflow.com/search?tab=newest&q=AutoHotkey) - 11 562
+3. [AutoIt](http://stackoverflow.com/search?tab=newest&q=AutoIt) - 6 438
+4. [pyautogui](http://stackoverflow.com/search?tab=newest&q=pyautogui) - 5 123
+5. [sikuli](http://stackoverflow.com/search?tab=newest&q=sikuli) - 2 820
+6. [pywinauto](http://stackoverflow.com/search?tab=newest&q=pywinauto) - **2 081**
+7. [Appium Desktop](https://stackoverflow.com/search?tab=newest&q=appium-desktop) - 1 124
+8. [WinAppDriver](https://stackoverflow.com/search?tab=newest&q=WinAppDriver) - 569
+9. [Winium](https://stackoverflow.com/search?tab=newest&q=Winium) - 207
+10. [RobotJS](https://stackoverflow.com/search?tab=newest&q=RobotJS) - 186
+11. [autopy](http://stackoverflow.com/search?tab=newest&q=autopy) - 184
+12. [FlaUI](https://stackoverflow.com/search?tab=newest&q=FlaUI) - 112
 13. [RAutomation](http://stackoverflow.com/search?tab=newest&q=RAutomation) - 104
-14. [Lackey](http://stackoverflow.com/search?tab=newest&q=lackey) - 81 (many results are irrelevant)
+14. [Lackey](http://stackoverflow.com/search?tab=newest&q=lackey) - 82 (many results are irrelevant)
 15. [LDTP](http://stackoverflow.com/search?tab=newest&q=LDTP) - 54
-16. [pyatom](http://stackoverflow.com/search?tab=newest&q=pyatom) - 28
+16. [pyatom](http://stackoverflow.com/search?tab=newest&q=pyatom) - 29
 17. [pyatspi](https://stackoverflow.com/search?tab=newest&q=pyatspi) - 21
 18. [fMBT](http://stackoverflow.com/search?tab=newest&q=fMBT) - 5
 
