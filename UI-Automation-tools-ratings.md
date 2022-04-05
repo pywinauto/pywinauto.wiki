@@ -30,12 +30,13 @@ This rating is maintained every month. The number in round brackets is a change 
 25. [AXUI](https://github.com/xcgspring/AXUI) - 60
 26. [win32-autogui (Ruby)](https://github.com/robertwahler/win32-autogui) - 53
 27. [au3_uiautomation](https://github.com/jvanegmond/au3_uiautomation) (for AutoIt) - 44
-28. [PyUIA](https://github.com/imsardine/pyuia) - 26
-29. [UISoup](https://github.com/F1ashhimself/UISoup) - 22
-30. [winguiauto](https://github.com/arkottke/winguiauto) - 20
-31. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 15
-32. [pyatspi2](https://github.com/GNOME/pyatspi2) - 13
-33. [uimap](https://github.com/renorzr/uimap) - 2
+28. [Pywinauto Recorder](https://github.com/beuaaa/pywinauto_recorder) - 40
+29. [PyUIA](https://github.com/imsardine/pyuia) - 26
+30. [UISoup](https://github.com/F1ashhimself/UISoup) - 22
+31. [winguiauto](https://github.com/arkottke/winguiauto) - 20
+32. [WindowTester Pro (Java SWT)](https://github.com/google/windowtester) - 15
+33. [pyatspi2](https://github.com/GNOME/pyatspi2) - 13
+34. [uimap](https://github.com/renorzr/uimap) - 2
 
 ### StackOverflow (number of tagged questions)
 1. [Appium](https://stackoverflow.com/questions/tagged/Appium) - 7250 (42.1% answered) (includes mobile related audience)
